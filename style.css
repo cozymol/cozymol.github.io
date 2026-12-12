@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
-  --bg: #101013;
-  --surface: #17171d;
+  --bg: #0c0d15;
+  --surface: #141622;
   --text: #f7f5ff;
   --muted: #b6b5c8;
   --accent: #f0bdd1;
@@ -15,7 +15,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 85px; }
 body {
   margin: 0;
   overflow-x: clip;
-  background: radial-gradient(ellipse 52rem 42rem at 88% 5%, #29232b 0%, transparent 92%), var(--bg);
+  background: radial-gradient(ellipse 52rem 42rem at 88% 5%, #1c1c38 0%, transparent 92%), var(--bg);
   color: var(--text);
   font: 1rem/1.65 var(--sans);
 }
@@ -28,7 +28,7 @@ button, summary { cursor: pointer; }
 .skip { position: fixed; z-index: 20; left: 1rem; top: 1rem; padding: .8rem 1rem; background: var(--text); color: var(--bg); transform: translateY(-200%); }
 .skip:focus { transform: none; }
 .shell { width: min(1200px, calc(100% - 88px)); margin-inline: auto; }
-.site-header { border-bottom: 1px solid var(--line); background: #101014ed; backdrop-filter: blur(18px); position: sticky; top: 0; z-index: 5; }
+.site-header { border-bottom: 1px solid var(--line); background: #0d0e18ca; backdrop-filter: blur(18px); position: sticky; top: 0; z-index: 5; }
 .header { min-height: 73px; display: flex; align-items: center; justify-content: space-between; gap: 1.4rem; }
 .brand { display: inline-flex; gap: .68rem; align-items: center; font-weight: 720; letter-spacing: -.025em; white-space: nowrap; }
 .mark { display: grid; place-items: center; width: 36px; height: 36px; background: #272329; border: 1px solid #e6bed346; border-radius: 12px; color: #f4e3ec; font: bold .83rem/1 var(--mono); letter-spacing: -.06em; }
@@ -54,7 +54,7 @@ h1 span { color: #e7a9c1; }
 .button-quiet { border-color: #ffffff30; background: #12131d9c; }
 .button-quiet:hover { border-color: #ffffff70; }
 
-.project-console { --spot: #a74d845f; --console-accent: #ffd1e1; min-width: 0; border-top: 1px solid #ffffff36; }
+.project-console { --spot: #a74d845f; --console-accent: #ffd1e1; min-width: 0; }
 .project-console[data-theme="books"] { --spot: #c99a5a70; --console-accent: #ffe2b1; }
 .project-console[data-theme="cloud"] { --spot: #479f9560; --console-accent: #c0f1df; }
 .switcher { display: grid; grid-template-columns: repeat(3, 1fr); gap: .65rem; }
