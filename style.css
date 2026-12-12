@@ -179,6 +179,7 @@ progress::-moz-progress-bar { background: var(--project-accent); border-radius: 
 
 .about { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 6vw, 6rem); padding-block: 4rem 5.7rem; border-top: 1px solid var(--line); }
 .about p:not(.eyebrow) { color: var(--muted); font-size: 1.13rem; margin-top: 0; }
+.about p strong { color: var(--text); font-weight: 720; }
 .contact-panel { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: clamp(1.4rem, 5vw, 4rem); border: 1px solid #c1bdff39; border-radius: var(--radius); background: radial-gradient(70% 150% at 92% 10%, #332b59, #151625 90%); }
 .contact-panel p:not(.eyebrow) { color: var(--muted); margin-bottom: 0; }
 .contact-panel .button { flex-shrink: 0; }
