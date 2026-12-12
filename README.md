@@ -1,6 +1,6 @@
 # Portfolio von Chris (cozymol)
 
-Statische Website für GitHub Pages. Die Projekttexte und Beispielansichten stehen in `index.html`. `style.css` enthält das Layout und berücksichtigt reduzierte Bewegung. `main.js` steuert die Projektbühne, die App-Galerien und die drei interaktiven Demos. Die Demos laufen mit Beispieldaten im Browser.
+Statische Website für GitHub Pages. Die Projekttexte und Aufnahmen stehen in `index.html`. `style.css` enthält das Layout und berücksichtigt reduzierte Bewegung. `main.js` steuert die Projektbühne, die Slideshow-Galerien und die Kapitel des MolCloud-Films. Die iPhone-Aufnahmen zeigen Beispieldaten. Der Film verwendet ein fiktives Inventar, verarbeitet mit MolClouds eigener Kartenlogik.
 
 Für eine lokale Vorschau `index.html` öffnen oder im Projektverzeichnis `python3 -m http.server 8080` ausführen und `http://localhost:8080` aufrufen.
 
