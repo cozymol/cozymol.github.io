@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c0d15">
-  <meta name="description" content="Chris · cozymol, Requirements Engineer mit privaten iOS- und Cloud-Projekten zum Ausprobieren.">
+  <meta name="theme-color" content="#101013">
+  <meta name="description" content="Chris · cozymol, Requirements Engineer mit eigenen iOS-Apps und einer selbst betriebenen Cloud. Ein Blick in MolFit, MolBooks und den Architektur-Atlas MolCloud Wiki.">
   <link rel="canonical" href="https://cozymol.github.io/">
   <meta property="og:url" content="https://cozymol.github.io/">
   <meta property="og:type" content="website">
@@ -15,8 +15,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Chris · cozymol — Requirements Engineering</title>
   <link rel="icon" href="assets/monogram.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=4">
-  <script src="main.js?v=4" defer></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="main.js?v=5" defer></script>
 
 </head>
 <body>
@@ -35,23 +35,16 @@
   <main id="inhalt">
     <section class="shell hero" id="start" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> cozymol <span class="divider">/</span> Portfolio</p>
+        <p class="eyebrow hero-byline">@cozymol</p>
         <h1 id="hero-title">Chris<span>.</span></h1>
         <p class="hero-role">Requirements Engineer</p>
-        <p class="intro">Meine privaten iOS-Apps und meine eigene Cloud zeigen, wie ich Anforderungen bis in die Umsetzung verfolge.</p>
+        <p class="intro">Meine Trainings-App nehme ich mit ins Studio. Mein Bücherregal passt aufs iPhone. Und wenn in meiner Cloud ein Dienst ausfällt, will ich sehen, was daran hängt. Für all das baue ich eigene Software.</p>
         <div class="hero-links">
-          <a class="button button-primary" href="#molfit" data-hero-link>MolFit ansehen <span aria-hidden="true">↘</span></a>
-          <a class="button button-quiet" href="#projekte">Alle Projekte</a>
+          <a class="button button-primary" href="#projekte">Meine Projekte <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="#ueber-mich">Über mich</a>
         </div>
       </div>
       <div class="project-console" data-console data-theme="fit">
-        <div class="console-bar">
-          <div class="switcher" role="group" aria-label="Projektvorschau wechseln" hidden>
-            <button type="button" aria-pressed="true" data-project="fit">MolFit</button>
-            <button type="button" aria-pressed="false" data-project="books">MolBooks</button>
-            <button type="button" aria-pressed="false" data-project="cloud">MolCloud Wiki</button>
-          </div>
-        </div>
         <div class="hero-visual" data-reactive>
           <div class="orbit orbit-one"></div>
           <div class="orbit orbit-two"></div>
@@ -71,7 +64,12 @@
         </div>
         <div class="console-caption">
           <span data-hero-caption>Krafttraining · Ernährung · Coach</span>
-          <a href="#molfit" data-hero-jump>Zum Projekt <span aria-hidden="true">↗</span></a>
+          <a href="#molfit" data-hero-jump>MolFit ansehen <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="switcher" role="group" aria-label="Projektvorschau wechseln" hidden>
+          <button type="button" aria-pressed="true" data-project="fit">MolFit</button>
+          <button type="button" aria-pressed="false" data-project="books">MolBooks</button>
+          <button type="button" aria-pressed="false" data-project="cloud">MolCloud Wiki</button>
         </div>
       </div>
     </section>
@@ -79,18 +77,18 @@
     <section class="shell projects" id="projekte" aria-labelledby="projects-title">
       <div class="section-heading">
         <h2 id="projects-title">Meine Projekte</h2>
-        <p>iPhone-Aufnahmen und eine Architektur-Zoomfahrt.</p>
+        <nav class="project-index" aria-label="Direkt zum Projekt"><a href="#molfit">MolFit</a><a href="#molbooks">MolBooks</a><a href="#molcloud">MolCloud Wiki</a></nav>
       </div>
 
       <article class="feature feature-fit" id="molfit" aria-labelledby="fit-title">
         <div class="feature-copy">
           <p class="eyebrow">iOS · Fitness</p>
           <h3 id="fit-title">MolFit</h3>
-          <p class="feature-lead">Ein Training, vom ersten Satz bis zur Auswertung.</p>
-          <p>MolFit verbindet Satzprotokoll, Pausentimer, Ernährung und Wochenverlauf.</p>
+          <p class="feature-lead">Welche Fortschritte mache ich beim Training?</p>
+          <p>Ich protokolliere jeden Satz direkt am Gerät. Später sehe ich, wie sich Gewichte und Wiederholungen von Einheit zu Einheit verändern.</p>
           <ul class="stack" aria-label="Technologien"><li>SwiftUI</li><li>SwiftData</li><li>ActivityKit</li></ul>
           <details>
-            <summary>Anforderung und Entscheidung</summary>
+            <summary>Was passiert beim Gerätewechsel?</summary>
             <p>Gewichte an zwei Geräten sind schwer vergleichbar. Deshalb führt jede Variante eine eigene Historie. Wechsle ich das Gerät, bleiben frühere Sätze ihrem ursprünglichen Gerät zugeordnet.</p>
           </details>
         </div>
@@ -130,11 +128,11 @@
           <p class="eyebrow">iOS · Lesen</p>
           <h3 id="books-title">MolBooks</h3>
           <p class="feature-lead">Vom Bücherregal zum Jahresrückblick.</p>
-          <p>Scannen, lesen, Lesesitzungen erfassen und den eigenen Fortschritt verfolgen.</p>
+          <p>Per ISBN-Scan finde ich die passende Ausgabe. Der Timer erfasst meine Lesezeit, die Jahresansicht zeigt, welche Bücher mich begleitet haben.</p>
           <ul class="stack" aria-label="Technologien"><li>SwiftUI</li><li>SwiftData</li><li>VisionKit</li></ul>
           <details>
-            <summary>Anforderung und Entscheidung</summary>
-            <p>Dasselbe Buch kann in mehreren Katalogen auftauchen. MolBooks führt Treffer mit gleicher ISBN zusammen. Meine Notizen und mein Lesefortschritt bleiben auch ohne Verbindung verfügbar.</p>
+            <summary>Woran erkennt MolBooks dasselbe Buch?</summary>
+            <p>Ein Scan kann Treffer aus mehreren Katalogen liefern. Die ISBN entscheidet, welche Treffer zur selben Ausgabe gehören. So erscheint sie in der Suche nur einmal.</p>
           </details>
         </div>
         <div class="project-stage books-stage">
@@ -174,12 +172,12 @@
         <div class="feature-copy">
           <p class="eyebrow">Web-App · Infrastruktur</p>
           <h3 id="cloud-title">MolCloud Wiki</h3>
-          <p class="feature-lead">Ein Atlas für selbst gehostete Systeme.</p>
-          <p>Die Zoomfahrt führt von der Übersicht über Netzwerkschnittstellen und Verbindungen bis in die Komponenten eines einzelnen Dienstes.</p>
+          <p class="feature-lead">Welche Dienste hängen an diesem Gateway?</p>
+          <p>Ein Klick zeigt die Netzwege. Beim Hineinzoomen öffnet sich der Host und gibt den Blick auf seine Dienste und deren Komponenten frei.</p>
           <ul class="stack" aria-label="Technologien"><li>JavaScript</li><li>Python</li><li>Docker</li></ul>
           <details>
-            <summary>Anforderung und Entscheidung</summary>
-            <p>In der Übersicht sollen auch viele Dienste auffindbar bleiben. Die Karte zeigt zuerst die Systeme und blendet beim Hineinzoomen deren Komponenten und Verbindungen ein. Zugriffe lassen sich je Server und Diagramm vergeben.</p>
+            <summary>Wann werden Verbindungen sichtbar?</summary>
+            <p>In der Gesamtansicht brauche ich Orientierung. Wähle ich ein System aus, sehe ich genau seine Verbindungen. Die Zoomstufe bestimmt, wie viel vom Innenleben sichtbar wird.</p>
           </details>
         </div>
         <figure class="cloud-film" data-cloud-film>
@@ -192,11 +190,11 @@
           <figcaption class="film-caption" id="cloud-film-caption">
             <p><strong>Semantischer Zoom</strong><span>22 Sekunden · Originale Kartenlogik mit fiktivem Inventar</span></p>
             <div class="film-chapters" role="group" aria-label="Video-Kapitel" hidden>
-              <button type="button" data-time="0">Übersicht</button>
-              <button type="button" data-time="3">Verbindungen</button>
-              <button type="button" data-time="6.4">Gateway</button>
-              <button type="button" data-time="10.6">Cloud-Host</button>
-              <button type="button" data-time="14.7">API</button>
+              <button type="button" aria-current="true" data-time="0"><img src="assets/atlas-uebersicht.jpg" width="336" height="189" loading="lazy" alt=""><span>Übersicht</span><small>0:00</small></button>
+              <button type="button" data-time="3"><img src="assets/atlas-verbindungen.jpg" width="336" height="189" loading="lazy" alt=""><span>Verbindungen</span><small>0:03</small></button>
+              <button type="button" data-time="6.4"><img src="assets/atlas-gateway.jpg" width="336" height="189" loading="lazy" alt=""><span>Gateway</span><small>0:06</small></button>
+              <button type="button" data-time="10.6"><img src="assets/atlas-host.jpg" width="336" height="189" loading="lazy" alt=""><span>Cloud-Host</span><small>0:10</small></button>
+              <button type="button" data-time="14.7"><img src="assets/atlas-api.jpg" width="336" height="189" loading="lazy" alt=""><span>API</span><small>0:14</small></button>
             </div>
           </figcaption>
         </figure>
@@ -204,25 +202,25 @@
     </section>
 
     <section class="shell about" id="ueber-mich" aria-labelledby="about-title">
-      <h2 id="about-title">Beruf und Projekte</h2>
-      <div>
-        <p><strong>Im Beruf</strong><br>Als Requirements Engineer kläre ich, was eine Software leisten soll. Eine gute Anforderung macht für alle Beteiligten verständlich, was gebaut wird und woran man erkennt, dass es funktioniert.</p>
-        <p><strong>In meinen Projekten</strong><br>Für meine Apps und meine Cloud entscheide ich selbst, was eine Funktion leisten soll, und prüfe das im Alltagseinsatz. Dadurch erkenne ich im Beruf früher, welche Folgen eine Anforderung für Daten, Bedienung und Betrieb haben kann.</p>
-      </div>
-    </section>
-
-    <section class="shell contact" id="kontakt" aria-labelledby="contact-title">
-      <div class="contact-panel">
-        <div><p class="eyebrow">Kontakt</p><h2 id="contact-title">Chris · cozymol</h2></div>
-        <a class="button button-primary" href="https://github.com/cozymol">Mein GitHub-Profil <span aria-hidden="true">↗</span></a>
+      <div><p class="eyebrow">Über mich</p><h2 id="about-title">Warum ich selbst baue.</h2></div>
+      <div class="about-copy">
+        <p>Als Requirements Engineer frage ich, was jemand mit einer Funktion erreichen will. Bei meinen privaten Projekten muss ich die Antwort selbst geben und später mit der Entscheidung leben.</p>
+        <p>„Ich will meine Gewichte vergleichen“ klang für MolFit erst einmal eindeutig. Aber zählt ein Satz an einer anderen Maschine als Fortschritt? Seitdem achte ich bei Anforderungen besonders darauf, welche Annahmen in einem scheinbar einfachen Wort stecken.</p>
+        <a class="button button-quiet" id="kontakt" href="https://github.com/cozymol">Chris · cozymol auf GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
   <footer class="shell footer"><a class="brand" href="#start"><span class="mark" aria-hidden="true">cm.</span> cozymol</a><a href="#start">Nach oben ↑</a></footer>
 
-  <dialog class="image-dialog" aria-label="Vergrößerte App-Ansicht">
+  <dialog class="image-dialog" aria-labelledby="viewer-title">
     <form method="dialog"><button class="dialog-close" aria-label="App-Ansicht schließen">×</button></form>
-    <div class="dialog-preview"></div>
+    <p class="viewer-label" data-viewer-project></p>
+    <div class="dialog-preview"><img alt=""></div>
+    <div class="viewer-controls">
+      <button type="button" data-viewer-step="-1" aria-label="Vorherige Aufnahme">‹</button>
+      <div aria-live="polite"><strong id="viewer-title"></strong><p data-viewer-caption></p></div>
+      <button type="button" data-viewer-step="1" aria-label="Nächste Aufnahme">›</button>
+    </div>
   </dialog>
 </body>
 </html>

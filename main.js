@@ -7,7 +7,6 @@ function pressOnly(buttons, selected) {
 const consolePanel = document.querySelector('[data-console]');
 const projectButtons = Array.from(consolePanel.querySelectorAll('[data-project]'));
 const scenes = Array.from(consolePanel.querySelectorAll('[data-scene]'));
-const heroAction = document.querySelector('[data-hero-link]');
 const heroJump = document.querySelector('[data-hero-jump]');
 const heroCaption = document.querySelector('[data-hero-caption]');
 const heroProjects = {
@@ -24,8 +23,7 @@ for (const button of projectButtons) {
     pressOnly(projectButtons, button);
     consolePanel.dataset.theme = key;
     for (const scene of scenes) scene.hidden = scene.dataset.scene !== key;
-    heroAction.href = project.target;
-    heroAction.firstChild.nodeValue = project.action + ' ';
+    heroJump.firstChild.nodeValue = project.action + ' ';
     heroJump.href = project.target;
     heroCaption.textContent = project.caption;
   });
@@ -47,6 +45,19 @@ if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').mat
 const lightbox = document.querySelector('.image-dialog');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const stopSlideshows = [];
+
+const viewerImage = lightbox.querySelector('.dialog-preview img');
+let stepViewer;
+
+for (const button of lightbox.querySelectorAll('[data-viewer-step]')) {
+  button.addEventListener('click', () => stepViewer(Number(button.dataset.viewerStep)));
+}
+lightbox.addEventListener('keydown', (event) => {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  event.preventDefault();
+  stepViewer(event.key === 'ArrowLeft' ? -1 : 1);
+});
+lightbox.addEventListener('close', () => { stepViewer = undefined; });
 
 for (const gallery of document.querySelectorAll('[data-gallery]')) {
   const shot = gallery.querySelector('[data-enlarge]');
@@ -148,10 +159,18 @@ for (const gallery of document.querySelectorAll('[data-gallery]')) {
     if (!lightbox.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 
     stop();
-    const enlarged = new Image();
-    enlarged.src = shot.href;
-    enlarged.alt = image.alt;
-    lightbox.querySelector('.dialog-preview').replaceChildren(enlarged);
+    function renderViewer() {
+      viewerImage.src = shot.href;
+      viewerImage.alt = image.alt;
+      lightbox.querySelector('[data-viewer-project]').textContent = project + ' · ' + count.textContent;
+      lightbox.querySelector('#viewer-title').textContent = title.textContent;
+      lightbox.querySelector('[data-viewer-caption]').textContent = caption.textContent;
+    }
+    stepViewer = (step) => {
+      select(current + step);
+      renderViewer();
+    };
+    renderViewer();
     lightbox.showModal();
     event.preventDefault();
   });
