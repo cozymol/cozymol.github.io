@@ -10,13 +10,17 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Chris · cozymol — Portfolio">
   <meta property="og:description" content="Native iOS-Apps und Werkzeuge für Self-Hosting. MolFit, MolBooks und MolCloud Wiki.">
-  <meta property="og:image" content="https://cozymol.github.io/assets/linkvorschau.jpg">
+  <meta property="og:image" content="https://cozymol.github.io/assets/linkvorschau.jpg?v=2">
   <meta property="og:image:alt" content="Portfolio von Chris mit MolFit, MolBooks und MolCloud Wiki">
   <meta name="twitter:card" content="summary_large_image">
   <title>Chris · cozymol — Portfolio</title>
   <link rel="icon" href="assets/monogram.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="main.js?v=2" defer></script>
+  <noscript><style>
+    .app-demo, .panel-top, .gallery-arrow, .gallery-controls { display: none !important; }
+    .gallery[hidden] { display: flex !important; justify-content: center; }
+  </style></noscript>
 </head>
 <body>
   <a class="skip" href="#inhalt">Zum Inhalt</a>
@@ -34,104 +38,202 @@
   <main id="inhalt">
     <section class="shell hero" id="start" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> Chris <span class="divider">/</span> Entwicklerportfolio</p>
-        <h1 id="hero-title">Software für<br>den <em>Alltag.</em></h1>
-        <p class="intro">Ich bin Chris. Ich baue native iPhone-Apps und mache komplexe Infrastruktur sichtbar.</p>
+        <p class="eyebrow"><span class="dot"></span> cozymol <span class="divider">/</span> Portfolio</p>
+        <h1 id="hero-title">Chris<span>.</span></h1>
+        <p class="hero-role">iOS-Apps &amp; Infrastruktur</p>
+        <p class="intro">Krafttraining, Lesefortschritt und Serverarchitektur. Drei Projekte, die du hier selbst ausprobieren kannst.</p>
         <div class="hero-links">
-          <a class="button button-primary" href="#projekte">Projekte ansehen <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="#kontakt">Kontakt <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#molfit" data-hero-link>MolFit ausprobieren <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="#projekte">Alle Projekte</a>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="hero-image hero-books"><img src="assets/molbooks-pergament.png" alt="" width="560" height="1059" fetchpriority="high"></div>
-        <div class="hero-image hero-fit phone"><img src="assets/coach.png" alt="" width="620" height="1348" fetchpriority="high"></div>
-        <span class="hero-tag tag-fit">MolFit</span><span class="hero-tag tag-books">MolBooks</span>
+      <div class="project-console" data-console data-theme="fit">
+        <div class="console-bar">
+          <div class="switcher" role="group" aria-label="Projektvorschau wechseln" hidden>
+            <button type="button" aria-pressed="true" data-project="fit">MolFit</button>
+            <button type="button" aria-pressed="false" data-project="books">MolBooks</button>
+            <button type="button" aria-pressed="false" data-project="cloud">MolCloud Wiki</button>
+          </div>
+        </div>
+        <div class="hero-visual" data-reactive>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-scenes">
+            <div class="hero-scene hero-devices" data-scene="fit">
+              <div class="hero-device hero-rear phone"><img src="assets/training.png" alt="MolFit mit Satzliste im laufenden Training" width="620" height="1348"></div>
+              <div class="hero-device hero-front phone"><img src="assets/coach.png" alt="MolFit Coach mit drei Zielringen" width="620" height="1348" fetchpriority="high"></div>
+            </div>
+            <div class="hero-scene hero-devices" data-scene="books" hidden>
+              <div class="hero-device hero-rear"><img src="assets/molbooks-bibliothek.png" alt="MolBooks mit Bücherregal" width="560" height="1059" loading="lazy"></div>
+              <div class="hero-device hero-front"><img src="assets/molbooks-pergament.png" alt="MolBooks mit Lesestatistik" width="560" height="1059" loading="lazy"></div>
+            </div>
+            <div class="hero-scene hero-cloud" data-scene="cloud" hidden aria-label="Vorschau der MolCloud-Architekturkarte mit Demodaten">
+              <div class="cloud-sketch">
+                <strong>Architekturkarte</strong>
+                <span class="sketch-root">Demo-Host</span>
+                <div class="sketch-branches"><span>Webdienst</span><span>Datenbank</span><span>Speicher</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="console-caption">
+          <span data-hero-caption>Krafttraining · Ernährung · Coach</span>
+          <a href="#molfit" data-hero-jump>Zur Demo <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
     <section class="shell projects" id="projekte" aria-labelledby="projects-title">
       <div class="section-heading">
-        <div><p class="eyebrow">Portfolio</p><h2 id="projects-title">Ausgewählte Projekte</h2></div>
-        <p>Zwei iPhone-Apps. Eine interaktive Infrastrukturkarte.</p>
+        <h2 id="projects-title">Projekte</h2>
+        <p>Direkt im Browser ausprobieren.</p>
       </div>
 
-      <article class="feature feature-fit" aria-labelledby="fit-title">
+      <article class="feature feature-fit" id="molfit" aria-labelledby="fit-title">
         <div class="feature-copy">
-          <p class="eyebrow">Native iOS-App <span class="divider">·</span> Fitness</p>
+          <p class="eyebrow">iOS · Fitness</p>
           <h3 id="fit-title">MolFit</h3>
-          <p class="feature-lead">Ein iPhone-Tagebuch für Krafttraining, Ernährung und Fortschritt.</p>
-          <p>Sätze, Mahlzeiten und Gewicht in einer App. Der Coach zeigt, ob du auf Kurs bist.</p>
+          <p class="feature-lead">Ein Training, vom ersten Satz bis zur Auswertung.</p>
+          <p>MolFit verbindet Satzprotokoll, Pausentimer, Ernährung und Wochenverlauf.</p>
           <ul class="stack" aria-label="Technologien"><li>SwiftUI</li><li>SwiftData</li><li>ActivityKit</li></ul>
           <details>
-            <summary>Einblick in die Umsetzung</summary>
-            <p>Der Pausentimer läuft als Live-Aktivität. Gerätevarianten haben eigene Verläufe. SwiftData hält den Verlauf lokal.</p>
+            <summary>Technik</summary>
+            <p>SwiftData hält den Verlauf lokal. Gerätevarianten haben eigene Statistiken, der Timer läuft als Live-Aktivität.</p>
           </details>
         </div>
-        <div class="project-stage fit-stage" data-gallery>
-          <div class="preview">
-            <a class="project-shot phone" href="assets/coach.png" aria-label="App-Bild vergrößern" data-enlarge>
-              <img src="assets/coach.png" alt="MolFit Coach mit Kurs-Ringen und Wochenübersicht" width="620" height="1348" loading="lazy" decoding="async">
-            </a>
+        <div class="project-stage fit-stage" data-project-panel>
+          <div class="panel-top">
+            <div class="switcher" role="group" aria-label="MolFit Präsentation" hidden>
+              <button type="button" aria-pressed="true" data-pane="demo">Demo</button>
+              <button type="button" aria-pressed="false" data-pane="gallery">App-Ansichten <span>5</span></button>
+            </div>
+            <span class="panel-note" data-panel-note>Demodaten</span>
           </div>
-          <div class="gallery-controls" role="group" aria-label="MolFit-Ansicht wechseln" hidden>
-            <button type="button" aria-pressed="true" data-image="assets/coach.png" data-alt="MolFit Coach mit Kurs-Ringen und Wochenübersicht">Coach</button>
-            <button type="button" aria-pressed="false" data-image="assets/training.png" data-alt="MolFit Satzprotokoll im laufenden Krafttraining">Training</button>
-            <button type="button" aria-pressed="false" data-image="assets/heute.png" data-alt="MolFit Heute mit nächstem Training, Kalorien und Makros">Heute</button>
+          <div class="app-demo" data-panel-content="demo" data-fit>
+            <div class="demo-header"><span>Live-Workout</span><span class="demo-pill">Push A</span></div>
+            <div class="demo-body">
+              <div class="demo-title"><strong>Bankdrücken</strong><span>3 Arbeitssätze</span></div>
+              <div class="demo-meta"><span data-fit-counter>0 / 3 Sätze</span><span data-fit-load>0 kg Volumen</span></div>
+              <progress max="3" value="0" aria-label="Trainingsfortschritt"></progress>
+              <div class="demo-track">
+                <div class="demo-track-row"><span>Satz</span><span>Gewicht</span><span>Wdh.</span><span>Fertig</span></div>
+                <div class="demo-track-row" data-set-row><span>1</span><span>60 kg</span><span>8</span><button type="button" data-set="0" aria-label="Satz 1 abhaken" aria-pressed="false">✓</button></div>
+                <div class="demo-track-row" data-set-row><span>2</span><span>60 kg</span><span>8</span><button type="button" data-set="1" aria-label="Satz 2 abhaken" aria-pressed="false" disabled>✓</button></div>
+                <div class="demo-track-row" data-set-row><span>3</span><span>60 kg</span><span>8</span><button type="button" data-set="2" aria-label="Satz 3 abhaken" aria-pressed="false" disabled>✓</button></div>
+              </div>
+              <div class="demo-foot">
+                <div><p data-fit-status role="status">Hake den ersten Satz ab.</p><span class="demo-timer" data-fit-timer role="timer" hidden></span></div>
+                <button class="demo-action" type="button" data-skip hidden>Pause überspringen</button>
+                <button class="demo-action" type="button" data-fit-reset hidden>Neu starten</button>
+              </div>
+            </div>
+          </div>
+          <div class="gallery" data-panel-content="gallery" data-gallery hidden>
+            <button type="button" class="gallery-arrow" data-step="-1" aria-label="Vorherige MolFit-Ansicht">‹</button>
+            <a class="project-shot phone" href="assets/coach.png" data-enlarge>
+              <img src="assets/coach.png" alt="MolFit Coach mit Kurs-Ringen und Wochenübersicht" width="620" height="1348" loading="lazy">
+            </a>
+            <button type="button" class="gallery-arrow" data-step="1" aria-label="Nächste MolFit-Ansicht">›</button>
+            <div class="gallery-controls" role="group" aria-label="MolFit-Ansicht wechseln">
+              <button type="button" aria-pressed="true" data-image="assets/coach.png" data-alt="MolFit Coach mit Kurs-Ringen und Wochenübersicht">Coach</button>
+              <button type="button" aria-pressed="false" data-image="assets/training.png" data-alt="MolFit Satzprotokoll im Krafttraining">Training</button>
+              <button type="button" aria-pressed="false" data-image="assets/heute.png" data-alt="MolFit Tagesübersicht">Heute</button>
+              <button type="button" aria-pressed="false" data-image="assets/ernaehrung.png" data-alt="MolFit Ernährungstagebuch und Makros">Ernährung</button>
+              <button type="button" aria-pressed="false" data-image="assets/profil.png" data-alt="MolFit Profil und Einstellungen">Profil</button>
+            </div>
           </div>
         </div>
       </article>
 
-      <article class="feature feature-books" aria-labelledby="books-title">
+      <article class="feature feature-books" id="molbooks" aria-labelledby="books-title">
         <div class="feature-copy">
-          <p class="eyebrow">Native iOS-App <span class="divider">·</span> Lesen</p>
+          <p class="eyebrow">iOS · Lesen</p>
           <h3 id="books-title">MolBooks</h3>
-          <p class="feature-lead">Ein privates Lesetagebuch mit eigener Bibliothek.</p>
-          <p>Bücher scannen, Lesezeit erfassen und den Jahresrückblick teilen.</p>
+          <p class="feature-lead">Vom Bücherregal zum Jahresrückblick.</p>
+          <p>Scannen, lesen, Lesesitzungen erfassen und den eigenen Fortschritt verfolgen.</p>
           <ul class="stack" aria-label="Technologien"><li>SwiftUI</li><li>SwiftData</li><li>VisionKit</li></ul>
           <details>
-            <summary>Einblick in die Umsetzung</summary>
-            <p>Buchkataloge werden über die ISBN zusammengeführt. Notizen und Lesefortschritt sind offline verfügbar.</p>
+            <summary>Technik</summary>
+            <p>Die App führt Treffer aus Buchkatalogen über die ISBN zusammen. Fortschritt und Notizen sind offline verfügbar.</p>
           </details>
         </div>
-        <div class="project-stage books-stage" data-gallery>
-          <div class="preview">
-            <a class="project-shot books-shot" href="assets/molbooks-pergament.png" aria-label="App-Bild vergrößern" data-enlarge>
-              <img src="assets/molbooks-pergament.png" alt="MolBooks Lesestatistik im hellen Pergament-Design" width="560" height="1059" loading="lazy" decoding="async">
-            </a>
+        <div class="project-stage books-stage" data-project-panel>
+          <div class="panel-top">
+            <div class="switcher" role="group" aria-label="MolBooks Präsentation" hidden>
+              <button type="button" aria-pressed="true" data-pane="demo">Demo</button>
+              <button type="button" aria-pressed="false" data-pane="gallery">App-Ansichten <span>6</span></button>
+            </div>
+            <span class="panel-note" data-panel-note>Demodaten</span>
           </div>
-          <div class="gallery-controls" role="group" aria-label="MolBooks-Erscheinungsbild wechseln" hidden>
-            <button type="button" aria-pressed="true" data-image="assets/molbooks-pergament.png" data-alt="MolBooks Lesestatistik im hellen Pergament-Design">Pergament</button>
-            <button type="button" aria-pressed="false" data-image="assets/molbooks-nachtlicht.png" data-alt="MolBooks Lesestatistik im dunklen Nachtlicht-Design">Nachtlicht</button>
+          <div class="app-demo books-demo" data-panel-content="demo" data-books>
+            <div class="demo-header"><span>Lesetisch</span><span class="demo-pill" data-streak>3 Tage in Folge</span></div>
+            <div class="demo-body">
+              <div class="book-info">
+                <div class="sample-cover" aria-hidden="true"><span>Atlas der<br>Wolkeninseln</span></div>
+                <div><div class="demo-title"><strong>Atlas der Wolkeninseln</strong><span>Fiktiver Titel</span></div>
+                  <div class="demo-meta"><span data-book-page>Seite 112 von 180</span><span data-book-pct>62 %</span></div>
+                  <progress max="180" value="112" aria-label="Lesefortschritt"></progress>
+                </div>
+              </div>
+              <form class="reading-form">
+                <div class="demo-meta">
+                  <label for="reading-pages">Seiten dieser Sitzung</label>
+                  <div class="stepper">
+                    <button type="button" data-page-step="-5" aria-label="Fünf Seiten weniger">−</button>
+                    <input type="number" id="reading-pages" min="1" max="68" value="20" required inputmode="numeric">
+                    <button type="button" data-page-step="5" aria-label="Fünf Seiten mehr">+</button>
+                  </div>
+                </div>
+                <button type="submit" class="demo-action">Lesesitzung speichern <span aria-hidden="true">↗</span></button>
+              </form>
+              <div class="demo-foot"><p data-books-status role="status">Was hast du heute gelesen?</p><button class="demo-action" type="button" data-books-reset hidden>Neu starten</button></div>
+            </div>
+          </div>
+          <div class="gallery" data-panel-content="gallery" data-gallery hidden>
+            <button type="button" class="gallery-arrow" data-step="-1" aria-label="Vorherige MolBooks-Ansicht">‹</button>
+            <a class="project-shot books-shot" href="assets/molbooks-bibliothek.png" data-enlarge>
+              <img src="assets/molbooks-bibliothek.png" alt="MolBooks Bücherregal" width="560" height="1059" loading="lazy">
+            </a>
+            <button type="button" class="gallery-arrow" data-step="1" aria-label="Nächste MolBooks-Ansicht">›</button>
+            <div class="gallery-controls" role="group" aria-label="MolBooks-Ansicht wechseln">
+              <button type="button" aria-pressed="true" data-image="assets/molbooks-bibliothek.png" data-alt="MolBooks Bücherregal">Bibliothek</button>
+              <button type="button" aria-pressed="false" data-image="assets/molbooks-entdecken.png" data-alt="MolBooks mit neuen Büchern und Empfehlungen">Entdecken</button>
+              <button type="button" aria-pressed="false" data-image="assets/molbooks-timer.png" data-alt="MolBooks Lesetimer">Timer</button>
+              <button type="button" aria-pressed="false" data-image="assets/molbooks-leseverlauf.png" data-alt="MolBooks Verlauf der Lesesitzungen">Verlauf</button>
+              <button type="button" aria-pressed="false" data-image="assets/molbooks-pergament.png" data-alt="MolBooks Lesestatistik im hellen Pergament-Design">Statistik</button>
+              <button type="button" aria-pressed="false" data-image="assets/molbooks-nachtlicht.png" data-alt="MolBooks Lesestatistik im dunklen Nachtlicht-Design">Nachtlicht</button>
+            </div>
           </div>
         </div>
       </article>
 
-      <article class="feature feature-cloud" aria-labelledby="cloud-title">
+      <article class="feature feature-cloud" id="molcloud" aria-labelledby="cloud-title">
         <div class="feature-copy">
-          <p class="eyebrow">Web-App <span class="divider">·</span> Infrastruktur</p>
+          <p class="eyebrow">Web-App · Infrastruktur</p>
           <h3 id="cloud-title">MolCloud Wiki</h3>
           <p class="feature-lead">Ein Atlas für selbst gehostete Systeme.</p>
-          <p>Vom Server bis zur einzelnen Anwendung. Beim Hineinzoomen zeigt die Karte Dienste und Datenwege im Zusammenhang.</p>
+          <p>Aus dem Inventar wird eine Karte. Wähle einen Dienst und verfolge seine Verbindungen.</p>
           <ul class="stack" aria-label="Technologien"><li>JavaScript</li><li>Python</li><li>Docker</li></ul>
           <details>
-            <summary>Einblick in die Umsetzung</summary>
-            <p>Inventar und Verbindungen liefern das Kartenmodell. Benutzerrechte regeln den Zugriff auf Server und Diagramme.</p>
+            <summary>Technik</summary>
+            <p>Die Karte hat mehrere Zoomstufen. Benutzerrechte regeln den Zugriff auf Server und Diagramme.</p>
           </details>
         </div>
         <div class="project-stage cloud-stage">
           <div class="atlas" data-atlas>
             <div class="atlas-heading"><span>Architekturkarte</span><span class="atlas-status"><span class="dot"></span> Demodaten</span></div>
-            <div class="atlas-map">
-              <div class="atlas-parent"><span class="atlas-glyph" aria-hidden="true">▤</span><span>Demo-Host</span></div>
-              <div class="atlas-nodes" role="group" aria-label="Beispieldienst auswählen">
-                <button type="button" aria-pressed="true" data-detail="Der Webdienst liest Inhalte aus der Datenbank. Statische Dateien liegen im Speicher."><span class="atlas-glyph" aria-hidden="true">▧</span> Webdienst</button>
-                <button type="button" aria-pressed="false" data-detail="Die Datenbank speichert Inhalte und Metadaten für den Webdienst."><span class="atlas-glyph" aria-hidden="true">◉</span> Datenbank</button>
-                <button type="button" aria-pressed="false" data-detail="Der Speicher stellt Beispieldateien und Medien für den Webdienst bereit."><span class="atlas-glyph" aria-hidden="true">▱</span> Speicher</button>
+            <div class="atlas-body">
+              <button class="atlas-back" type="button" hidden>← Übersicht</button>
+              <div class="atlas-map">
+                <div class="atlas-parent"><span class="atlas-glyph" aria-hidden="true">▤</span><span data-atlas-root>Demo-Host</span></div>
+                <div class="atlas-nodes" role="group" aria-label="Beispieldienst auswählen">
+                  <button type="button" data-node="0"><span class="atlas-glyph" aria-hidden="true">▧</span><span>Webdienst</span></button>
+                  <button type="button" data-node="1"><span class="atlas-glyph" aria-hidden="true">◉</span><span>Datenbank</span></button>
+                  <button type="button" data-node="2"><span class="atlas-glyph" aria-hidden="true">▱</span><span>Speicher</span></button>
+                </div>
               </div>
+              <p class="atlas-detail" aria-live="polite">Wähle einen Dienst, um seine Verbindungen zu sehen.</p>
             </div>
-            <p class="atlas-detail" aria-live="polite">Der Webdienst liest Inhalte aus der Datenbank. Statische Dateien liegen im Speicher.</p>
           </div>
         </div>
       </article>
