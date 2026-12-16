@@ -147,6 +147,8 @@ cases.classList.add('enhanced');
 selectCase(0);
 
 function showCaseLink(hash, focus = false) {
+  if (hash === '#timer') hash = '#progression';
+  if (hash === '#katalog') hash = '#ausgaben';
   const index = examples.findIndex(item => '#' + item.id === hash);
   if (index < 0) return;
   selectCase(index);
@@ -273,6 +275,10 @@ function galleryFor(project) {
   const secondary = stage.querySelector('.secondary');
   const links = [...gallery.querySelectorAll('.shots a')];
   const controls = gallery.querySelector('.controls');
+  const caption = document.createElement('p');
+  caption.className = 'gallery-caption';
+  caption.setAttribute('aria-live', 'polite');
+  controls.after(caption);
   const start = project.querySelector('[data-show]');
   let current = 0;
 
@@ -297,6 +303,7 @@ function galleryFor(project) {
     secondary.setAttribute('aria-label', 'Weiter zu ' + next.title);
     controls.querySelector('strong').textContent = item.title;
     controls.querySelector('span').textContent = (current + 1) + ' / ' + items.length;
+    caption.textContent = item.caption;
     markCurrent(links, links[current]);
     if (!dialog.open) reveal(focus, {translate:'7% 0', opacity:.52, scale:'.95'}, 440);
   }
@@ -311,6 +318,7 @@ function galleryFor(project) {
   onSwipe(stage, change);
   onArrows(gallery, change);
   links.forEach((link, index) => replaceClick(link, () => select(index)));
+  caption.textContent = items[0].caption;
   markCurrent(links, links[0]);
   for (const button of controls.querySelectorAll('button')) {
     button.addEventListener('click', () => change(Number(button.dataset.step)));

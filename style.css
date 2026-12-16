@@ -165,6 +165,7 @@ h2 { font-size: clamp(2.6rem,5vw,5.25rem); letter-spacing: -.054em; text-wrap: b
 .category { color: var(--tint,var(--blue)); font-size: .89rem; font-weight: 540 }
 .summary h3 { font-size: clamp(3.2rem,5.3vw,5.75rem); margin: 1rem 0 1.35rem }
 .description, .case-body p:not(.category), .about p { color: #c7cad9; font-size: clamp(1.07rem,1.34vw,1.3rem); text-wrap: pretty; line-height: 1.62 }
+.description + .description { margin-top: .85em }
 .tech { color: var(--tint); margin: 1.5rem 0 2rem; font-size: .92rem }
 .detail { display: block; width: fit-content; margin-top: 1.15rem; padding: .55rem 0; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: #ffffff50; font-size: .96rem }
 .detail:hover { text-decoration-color: currentColor }
@@ -178,6 +179,15 @@ h2 { font-size: clamp(2.6rem,5vw,5.25rem); letter-spacing: -.054em; text-wrap: b
 .controls strong, .controls span { display: block }
 .controls strong { font-weight: 530 }
 .controls span { font-size: .8rem; color: #c9c8d8; font-variant-numeric: tabular-nums }
+.gallery-caption {
+  margin: .8rem auto 0;
+  max-width: 29rem;
+  min-height: 3lh;
+  text-align: center;
+  text-wrap: balance;
+  color: #d3d6e5;
+  font-size: .95rem;
+}
 .shots { text-align: center; margin: .9rem auto 0; color: #e2e3ee; font-size: .92rem }
 .shots summary { cursor: pointer }
 .shots a { display: inline-block; padding: .5rem }
@@ -316,6 +326,7 @@ dialog::backdrop { background: var(--bg) }
   .case-body h3 { font-size: 1.68rem }
   dl { grid-template-columns: 1fr; gap: .3rem }
   dd + dt { margin-top: .75rem }
+  .gallery-caption { font-size: .9rem; min-height: 4lh }
   .controls div { min-width: 8.8rem }
   .controls strong { font-size: .92rem }
   .movie-side { display: none }

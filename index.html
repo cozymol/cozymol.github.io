@@ -19,8 +19,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/cm.svg" type="image/svg+xml">
   <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=12">
-  <script defer src="main.js?v=11"></script>
+  <link rel="stylesheet" href="style.css?v=13">
+  <script defer src="main.js?v=12"></script>
   <script defer src="light.js?v=10"></script>
 </head>
 <body>
@@ -90,12 +90,13 @@
       </div>
       <article id="molfit" class="project fit" aria-labelledby="molfit-title">
         <div class="summary">
-          <p class="category"><svg aria-hidden="true"><use href="#fitness"/></svg>Training & Ernährung</p>
+          <p class="category"><svg aria-hidden="true"><use href="#fitness"/></svg>Krafttraining &amp; Ernährung</p>
           <h3 id="molfit-title">MolFit</h3>
-          <p class="description">Zwischen zwei Sätzen im Studio will ich kurz Gewicht und Wiederholungen eintragen und das iPhone wieder weglegen. Wie viel Pause mir bleibt, sehe ich auf dem Sperrbildschirm.</p>
-          <p class="tech">SwiftUI · SwiftData · ActivityKit</p>
+          <p class="description">Mehr Gewicht oder noch eine Wiederholung? Seit Monaten feile ich an dem Algorithmus, der mir diese Entscheidung im Studio Satz für Satz abnimmt.</p>
+          <p class="description">Im Verlauf sehe ich für jede Übung, wie ich mich steigere. Mein Coach bezieht auch Ernährung und Körpergewicht ein. In einer Diät wertet er es zum Beispiel als Erfolg, wenn ich meine Kraft halte.</p>
+          <p class="tech">SwiftUI · SwiftData · Double Progression</p>
           <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
-          <a class="detail" href="#timer">Warum der Timer eine Endzeit braucht</a>
+          <a class="detail" href="#progression">Wie MolFit den nächsten Satz berechnet</a>
         </div>
         <div class="gallery" role="group" aria-label="MolFit Aufnahmen">
           <div class="stage">
@@ -115,24 +116,25 @@
           <details class="shots">
             <summary>Alle Aufnahmen</summary>
             <div>
-              <a href="assets/training.png" data-caption="Nach jedem Satz trage ich Gewicht und Wiederholungen ein.">Training</a>
-              <a href="assets/coach.png" data-caption="Im Coach sehe ich, welche meiner Wochenziele noch offen sind.">Coach</a>
-              <a href="assets/trainingsplaene.png" data-caption="Zu jedem Plan gehören die Trainingstage und die Übungen.">Trainingspläne</a>
-              <a href="assets/heute.png" data-caption="Für das heutige Pull-Training sind acht Übungen mit insgesamt 24 Sätzen geplant.">Heute</a>
-              <a href="assets/ernaehrung.png" data-caption="So verteilen sich die Kalorien auf die einzelnen Mahlzeiten.">Ernährung</a>
-              <a href="assets/profil.png" data-caption="Hier lässt sich der Ton am Ende der Pause vorab anhören.">Profil</a>
+              <a href="assets/training.png" data-caption="MolFit schlägt mir für den nächsten Satz neun Klimmzüge mit 27,5 kg Unterstützung vor.">Training</a>
+              <a href="assets/coach.png" data-caption="Ich kann mehrere Kraftziele gleichzeitig verfolgen. Mein Coach zeigt mir, wo ich stehe, und gibt mir Tipps.">Coach</a>
+              <a href="assets/trainingsplaene.png" data-caption="Ich kann zwischen meinen Plänen wechseln und für jede Übung festlegen, in welchen Schritten ich mich steigere.">Trainingspläne</a>
+              <a href="assets/heute.png" data-caption="Hier starte ich mein Training und halte im Fototagebuch fest, wie ich mich über die Monate verändere.">Heute</a>
+              <a href="assets/ernaehrung.png" data-caption="Mein übliches Frühstück trägt MolFit automatisch ein. Bei anderen Mahlzeiten hilft die KI per Foto oder Text.">Ernährung</a>
+              <a href="assets/profil.png" data-caption="Meine Trainingsdaten, Mahlzeiten und Fortschrittsfotos kann ich zusammen sichern.">Profil</a>
             </div>
           </details>
         </div>
       </article>
       <article id="molbooks" class="project books" aria-labelledby="molbooks-title">
         <div class="summary">
-          <p class="category"><svg aria-hidden="true"><use href="#book"/></svg>Bibliothek & Lesetimer</p>
+          <p class="category"><svg aria-hidden="true"><use href="#book"/></svg>Bibliothek &amp; Buchempfehlungen</p>
           <h3 id="molbooks-title">MolBooks</h3>
-          <p class="description">Wie lange habe ich eigentlich für dieses Buch gebraucht? MolBooks merkt sich für jeden Leseabend, wie viel Zeit vergangen ist und bis zu welcher Seite ich gekommen bin.</p>
+          <p class="description">„Ich suche eine Fantasyreihe mit Drachen. Am liebsten eine, die schon abgeschlossen ist.“ Für solche Wünsche habe ich „Frag Mol“ entwickelt.</p>
+          <p class="description">Die KI kennt auf Wunsch meine Lieblingsbücher und sogar die, die ich abgebrochen habe. MolBooks zeigt mir nur Vorschläge, für die sich Titel und Autor in einem Buchkatalog finden.</p>
           <p class="tech">SwiftUI · SwiftData · VisionKit</p>
           <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
-          <a class="detail" href="#katalog">Ein Buch aus zwei Katalogen</a>
+          <a class="detail" href="#ausgaben">Wie MolBooks zwei Ausgaben erkennt</a>
         </div>
         <div class="gallery" role="group" aria-label="MolBooks Aufnahmen">
           <div class="stage">
@@ -146,22 +148,23 @@
           </div>
           <div class="controls" hidden>
             <button class="round" data-step="-1" aria-label="MolBooks zurück"><svg aria-hidden="true"><use href="#prev"/></svg></button>
-            <div aria-live="polite"><strong>Bibliothek</strong><span>1 / 10</span></div>
+            <div aria-live="polite"><strong>Bibliothek</strong><span>1 / 11</span></div>
             <button class="round" data-step="1" aria-label="MolBooks weiter"><svg aria-hidden="true"><use href="#next"/></svg></button>
           </div>
           <details class="shots">
             <summary>Alle Aufnahmen</summary>
             <div>
-              <a href="assets/molbooks-bibliothek.png" data-caption="Im Regal kann ich nach Büchern filtern, die ich gerade lese.">Bibliothek</a>
-              <a href="assets/molbooks-dark-detail.png" data-caption="Aus dem bisherigen Lesetempo schätzt MolBooks, wie lange die übrigen 628 Seiten dauern.">Buchdetails</a>
-              <a href="assets/molbooks-suche.png" data-caption="Für die Suche reichen ein paar Wörter aus dem Titel und der Name der Autorin.">Katalogsuche</a>
-              <a href="assets/molbooks-entdecken.png" data-caption="Was gibt es Neues in meinen Lieblingsgenres?">Entdecken</a>
-              <a href="assets/molbooks-timer.png" data-caption="Am Ende der Lesezeit trage ich ein, bis zu welcher Seite ich gekommen bin.">Lesetimer</a>
-              <a href="assets/molbooks-leseverlauf.png" data-caption="Jeder Leseabend hat seinen eigenen Eintrag.">Leseverlauf</a>
-              <a href="assets/molbooks-statistik.png" data-caption="Die fünf gelesenen Bücher kommen zusammen auf 2.438 Seiten.">Leseziele</a>
-              <a href="assets/molbooks-dark-statistik.png" data-caption="So sieht der Jahresstand im Nachtmodus aus.">Nachtmodus</a>
-              <a href="assets/molbooks-dark-bibliothek.png" data-caption="Mit dem Filter „Am Lesen“ finde ich die Bücher wieder, die ich angefangen habe.">Nachtbibliothek</a>
-              <a href="assets/molbooks-jahresrueckblick.png" data-caption="Zum Jahresende kann ich durch mein Lesejahr blättern.">Jahresrückblick</a>
+              <a href="assets/molbooks-bibliothek.png" data-caption="In meinem Regal stehen gedruckte Bücher und E-Books vom Kobo nebeneinander.">Bibliothek</a>
+              <a href="assets/molbooks-dark-detail.png" data-caption="Noch 628 Seiten „Iron Flame“. Aus meinem bisherigen Lesetempo schätzt MolBooks, wie viele Lesestunden mir bleiben.">Buchdetails</a>
+              <a href="assets/molbooks-suche.png" data-caption="Bücher füge ich über die Suche oder per ISBN-Scan hinzu. Auch eine andere Ausgabe im Regal erkennt MolBooks.">Katalogsuche</a>
+              <a href="assets/molbooks-entdecken.png" data-caption="Für persönliche Empfehlungen berücksichtigt MolBooks auch, welche Bücher ich abgebrochen habe.">Entdecken</a>
+              <a href="assets/molbooks-frag-mol.png" data-caption="„Frag Mol“ erklärt, warum ein Buch zu meiner Frage passt. Von hier kann ich es direkt auf die Wunschliste setzen.">Frag Mol</a>
+              <a href="assets/molbooks-timer.png" data-caption="Nach dem Lesen trage ich nur die letzte Seite ein. Die Zeit hat MolBooks schon mitgeschrieben.">Lesetimer</a>
+              <a href="assets/molbooks-leseverlauf.png" data-caption="Die letzten acht Seiten habe ich in zehn Minuten gelesen. Für das ganze Buch habe ich 19 Tage gebraucht.">Leseverlauf</a>
+              <a href="assets/molbooks-statistik.png" data-caption="Die fünf Bücher, die ich dieses Jahr zu Ende gelesen habe, kommen zusammen auf 2.438 Seiten.">Leseziele</a>
+              <a href="assets/molbooks-dark-statistik.png" data-caption="30 Minuten am Tag schaffe ich locker. Bis zu meinem Jahresziel von 24 Büchern fehlen mir noch 19.">Nachtmodus</a>
+              <a href="assets/molbooks-dark-bibliothek.png" data-caption="Welche Bücher habe ich gerade angefangen? Ein Tipp auf „Am Lesen“ blendet alle anderen aus.">Nachtbibliothek</a>
+              <a href="assets/molbooks-jahresrueckblick.png" data-caption="Aus den einzelnen Leseabenden entsteht ein persönlicher Jahresrückblick zum Durchblättern.">Jahresrückblick</a>
             </div>
           </details>
         </div>
@@ -214,33 +217,33 @@
         <div class="cases">
           <div class="case-picker">
             <div class="case-list" role="group" aria-label="Beispiel wählen" hidden>
-              <button aria-pressed="true" aria-controls="timer"><svg aria-hidden="true"><use href="#fitness"/></svg>Pausentimer</button>
-              <button aria-pressed="false" aria-controls="katalog"><svg aria-hidden="true"><use href="#book"/></svg>Katalogsuche</button>
+              <button aria-pressed="true" aria-controls="progression"><svg aria-hidden="true"><use href="#fitness"/></svg>Progression</button>
+              <button aria-pressed="false" aria-controls="ausgaben"><svg aria-hidden="true"><use href="#book"/></svg>Ausgaben</button>
               <button aria-pressed="false" aria-controls="dosis"><svg aria-hidden="true"><use href="#capsule"/></svg>Bestätigung</button>
             </div>
             <div class="trace" aria-hidden="true" hidden>
-              <div class="fit"><span>02:00<small>Start</small></span><i></i><span>01:30<small>Stopp</small></span><i></i><span>01:30<small>Weiter</small></span></div>
-              <div class="books"><span>2<small>Quellen</small></span><i></i><span>1<small>ISBN</small></span><i></i><span>1<small>Treffer</small></span></div>
+              <div class="fit"><span>15 kg<small>Hilfe</small></span><i></i><span>−2,5 kg<small>eine Stufe</small></span><i></i><span>12,5 kg<small>Hilfe</small></span></div>
+              <div class="books"><span>2<small>Formate</small></span><i></i><span>1<small>Buch</small></span><i></i><span>1×<small>gelesen</small></span></div>
               <div class="medi"><span>2<small>Aktionen</small></span><i></i><span>1<small>Kennung</small></span><i></i><span>1<small>Eintrag</small></span></div>
             </div>
           </div>
           <div class="case-body" aria-live="polite">
-            <article id="timer" class="fit">
-              <p class="category">MolFit · Zeitsteuerung</p>
-              <h3>Der Timer läuft, das iPhone ist gesperrt.</h3>
-              <p>Wenn ich den Timer auf dem Sperrbildschirm anhalte und in der App fortsetze, darf mir keine Sekunde Pause verloren gehen.</p>
+            <article id="progression" class="fit">
+              <p class="category">MolFit · Double Progression</p>
+              <h3>Wann sind 12,5 Kilo anstrengender als 15?</h3>
+              <p>Beim Latzug ziehe ich das eingestellte Gewicht selbst. Bei unterstützten Klimmzügen nimmt mir die Maschine genau dieses Gewicht ab. Je kleiner die Zahl, desto mehr ziehe ich aus eigener Kraft.</p>
               <dl>
-                <dt>Umsetzung</dt><dd>Beide Anzeigen rechnen mit derselben Endzeit. Erst beim Anhalten speichere ich die restlichen Sekunden. Daraus ergibt sich beim Fortsetzen die neue Endzeit.</dd>
-                <dt>Testfall</dt><dd>Von zwei Minuten sind 30 Sekunden vorbei, als ich den Timer anhalte. Selbst wenn ich erst zehn Minuten später weitermache, müssen mir noch 90 Sekunden bleiben.</dd>
+                <dt>Umsetzung</dt><dd>Bei der Double Progression steigere ich zuerst die Zahl der Wiederholungen. Erreiche ich die Obergrenze und hätte noch mindestens zwei geschafft, schlägt MolFit die nächste Gerätestufe vor. Für jede Übung ist hinterlegt, in welche Richtung es schwerer wird.</dd>
+                <dt>Testfall</dt><dd>Mein Ziel sind 8 bis 12 Klimmzüge. Mit 15 kg Unterstützung schaffe ich alle zwölf und habe noch drei in Reserve. Das Gerät hat 2,5-kg-Stufen. Für den nächsten Satz erwarte ich 8 Klimmzüge mit 12,5 kg Unterstützung.</dd>
               </dl>
             </article>
-            <article id="katalog" class="books">
-              <p class="category">MolBooks · Datenintegration</p>
-              <h3>Ein Buch, zwei Treffer.</h3>
-              <p>Im Test liefern zwei Kataloge dieselbe Ausgabe von „Fourth Wing“. Die Deutsche Nationalbibliothek kennt die Seitenzahl und die Reihe, Open Library hat das Cover.</p>
+            <article id="ausgaben" class="books">
+              <p class="category">MolBooks · Bibliothek</p>
+              <h3>Zweimal im Regal, einmal gelesen.</h3>
+              <p>Ich habe ein Buch auf dem Kobo zu Ende gelesen und kaufe mir später das Taschenbuch. Was passiert mit meiner Lesestatistik, wenn ich den Barcode scanne?</p>
               <dl>
-                <dt>Umsetzung</dt><dd>Taschenbuch und gebundene Ausgabe heißen oft gleich. Deshalb führe ich nur Treffer mit derselben ISBN zusammen. Zehnstellige Nummern rechne ich vorher in die 13-stellige Form um.</dd>
-                <dt>Testfall</dt><dd>Im Ergebnis erwarte ich genau eine Ausgabe mit 764 Seiten, der Reihe „Flammengeküsst“ und dem Link zum Cover.</dd>
+                <dt>Umsetzung</dt><dd>In MolBooks erfasse ich getrennt, welche Ausgaben ich besitze und wie oft ich ein Buch gelesen habe. Die ISBN kennzeichnet die Ausgabe. Um dasselbe Buch in einem anderen Format zu erkennen, vergleiche ich auch Titel, Autor und bei Reihen den Band.</dd>
+                <dt>Testfall</dt><dd>„Das Paket“ von Sebastian Fitzek steht schon als gelesenes E-Book im Regal. Nach dem Scan soll der Eintrag beide Formate zeigen. In der Statistik bleibt es bei einem Lesedurchgang.</dd>
               </dl>
             </article>
             <article id="dosis" class="medi">

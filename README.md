@@ -6,8 +6,8 @@
 
 Drei eigene iOS-Projekte mit Aufnahmen aus dem Simulator und Beispieldaten. Zu jeder App gibt es eine Anforderung, die technische Entscheidung und einen konkreten Testfall.
 
-- [MolFit](https://cozymol.github.io/#molfit) · Pausentimer in der App und auf dem Sperrbildschirm
-- [MolBooks](https://cozymol.github.io/#molbooks) · Buchdaten aus mehreren Katalogen zusammenführen
+- [MolFit](https://cozymol.github.io/#molfit) · Double Progression, persönliche Kraftziele und Ernährungsroutinen
+- [MolBooks](https://cozymol.github.io/#molbooks) · KI-Buchtipps mit Katalogabgleich und eine Bibliothek für E-Books und gedruckte Ausgaben
 - [MediMol](https://cozymol.github.io/#medimol) · Doppelte Bestätigungen erkennen
 
 ## Lokale Vorschau
