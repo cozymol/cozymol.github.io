@@ -87,7 +87,8 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.05em; line-height: 1 }
 h1 { font-size: clamp(3.35rem, 6.05vw, 6.05rem); letter-spacing: -.058em; line-height: 1.035 }
 h1 > span { display: block; width: fit-content; padding: 0 .025em .045em 0; white-space: nowrap }
 h1 > span:nth-child(2) { color: #cfd9fe; background: linear-gradient(110deg, #f8faff 0%, #b4caff 47%, #ae9aff); background-clip: text; -webkit-text-fill-color: transparent }
-.lead { color: #c2c9dd; max-width: 24em; font-size: clamp(1.08rem,1.46vw,1.36rem); margin: 1.55rem 2rem 0 0; line-height: 1.58; text-wrap: pretty; letter-spacing: -.01em }
+.lead { color: #c2c9dd; max-width: 24em; font-size: clamp(1.08rem,1.46vw,1.36rem); margin: 1.55rem 2rem 0 0; line-height: 1.58; text-wrap: balance; letter-spacing: -.01em }
+.lead span { display: block }
 .actions { margin-top: 2rem; flex-wrap: wrap; gap: .85rem }
 .actions svg, .summary .pill svg { width: 1.05rem }
 .showcase { --light: #93afff; position: relative; display: grid; justify-items: center; gap: clamp(1.35rem,3.8vh,3rem) }
