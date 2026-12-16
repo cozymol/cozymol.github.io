@@ -3,223 +3,293 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c0d15">
-  <meta name="description" content="Chris · cozymol, Requirements Engineer mit eigenen iOS-Apps und einer selbst betriebenen Cloud. Ein Blick in MolFit, MolBooks und den Architektur-Atlas MolCloud Wiki.">
+  <meta name="theme-color" content="#070914">
+  <title>Christopher Mätzel · Requirements Engineer</title>
+  <meta name="description" content="Ich bin Christopher Mätzel, Requirements Engineer. An meinen iOS-Apps MolFit, MolBooks und MediMol zeige ich, wie ich Anforderungen in Software übersetze und teste.">
   <link rel="canonical" href="https://cozymol.github.io/">
   <meta property="og:url" content="https://cozymol.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Chris · cozymol — Requirements Engineering">
-  <meta property="og:description" content="Requirements Engineering im Beruf. MolFit, MolBooks und MolCloud Wiki als private Projekte.">
-  <meta property="og:image" content="https://cozymol.github.io/assets/linkvorschau.jpg?v=3">
-  <meta property="og:image:alt" content="Chris · Requirements Engineer mit den privaten Projekten MolFit, MolBooks und MolCloud Wiki">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Christopher Mätzel · Requirements Engineer">
+  <meta property="og:description" content="Drei eigene iOS-Apps und die Entscheidungen hinter MolFit, MolBooks und MediMol.">
+  <meta property="og:image" content="https://cozymol.github.io/assets/portfolio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Christopher Mätzel, Requirements Engineer. MolFit, MolBooks und MediMol auf dem iPhone.">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Chris · cozymol — Requirements Engineering</title>
-  <link rel="icon" href="assets/monogram.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=6">
-  <script src="main.js?v=5" defer></script>
-
+  <link rel="icon" href="assets/cm.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=10">
+  <script defer src="main.js?v=10"></script>
+  <script defer src="light.js?v=10"></script>
 </head>
 <body>
-  <a class="skip" href="#inhalt">Zum Inhalt</a>
-  <header class="site-header">
-    <div class="shell header">
-      <a class="brand" href="#start" aria-label="cozymol, zur Startseite"><span class="mark" aria-hidden="true">cm.</span> cozymol</a>
-      <nav aria-label="Hauptnavigation">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.17c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.73 0-1.26.45-2.3 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.06a4.5 4.5 0 0 1 1.19 3.1c0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.06.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.8Q6 3.2 7.5 4L20 11.1Q21.6 12 20 12.9L7.5 20Q6 20.8 6 19.2Z" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="fitness" viewBox="0 0 24 24"><g transform="rotate(-42 12 12)"><path d="M1 12h2m4 0h10m4 0h2"/><rect x="3" y="6" width="4" height="12" rx="1.2"/><rect x="17" y="6" width="4" height="12" rx="1.2"/></g></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4.5v15Q8 18 12 21q4-3 10-1.5v-15Q16 3 12 6v15"/></symbol>
+    <symbol id="capsule" viewBox="0 0 24 24"><path d="M4.6 11.6l7-7a5.52 5.52 0 0 1 7.8 7.8l-7 7a5.52 5.52 0 0 1-7.8-7.8ZM8 8l8 8"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+  </svg>
+  <a class="skip" href="#projekte">Zu den Projekten</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#start" aria-label="Christopher Mätzel – Startseite">CM<span>.</span></a>
+      <nav id="nav" aria-label="Hauptnavigation">
         <a href="#projekte">Projekte</a>
+        <a href="#arbeitsweise">Arbeitsweise</a>
         <a href="#ueber-mich">Über mich</a>
       </nav>
-      <a class="header-link" href="https://github.com/cozymol">GitHub <span aria-hidden="true">↗</span></a>
+      <a class="pill github" href="https://github.com/cozymol"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+      <button class="round menu" hidden aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true"><use href="#menu"/></svg></button>
     </div>
   </header>
-
-  <main id="inhalt">
-    <section class="shell hero" id="start" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow hero-byline">@cozymol</p>
-        <h1 id="hero-title">Chris<span>.</span></h1>
-        <p class="hero-role">Requirements Engineer</p>
-        <p class="intro">Meine Trainings-App nehme ich mit ins Studio. Mein Bücherregal passt aufs iPhone. Und wenn in meiner Cloud ein Dienst ausfällt, will ich sehen, was daran hängt. Für all das baue ich eigene Software.</p>
-        <div class="hero-links">
-          <a class="button button-primary" href="#projekte">Meine Projekte <span aria-hidden="true">↘</span></a>
-          <a class="button button-quiet" href="#ueber-mich">Über mich</a>
-        </div>
-      </div>
-      <div class="project-console" data-console data-theme="fit">
-        <div class="hero-visual" data-reactive>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="hero-scenes">
-            <div class="hero-scene hero-devices" data-scene="fit">
-              <div class="hero-device hero-rear phone"><img src="assets/training.png" alt="MolFit mit Satzliste im laufenden Training" width="620" height="1348"></div>
-              <div class="hero-device hero-front phone"><img src="assets/coach.png" alt="MolFit Coach mit drei Zielringen" width="620" height="1348" fetchpriority="high"></div>
-            </div>
-            <div class="hero-scene hero-devices" data-scene="books" hidden>
-              <div class="hero-device hero-rear"><img src="assets/molbooks-bibliothek.png" alt="MolBooks mit Bücherregal" width="560" height="1059" loading="lazy"></div>
-              <div class="hero-device hero-front"><img src="assets/molbooks-pergament.png" alt="MolBooks mit Lesestatistik" width="560" height="1059" loading="lazy"></div>
-            </div>
-            <div class="hero-scene hero-cloud" data-scene="cloud" hidden>
-              <img src="assets/molcloud-zoom.jpg" alt="MolCloud-Karte mit sichtbaren Netzwerkverbindungen nach der Gateway-Auswahl" width="1280" height="720" loading="lazy">
-            </div>
+  <main>
+    <section class="hero" id="start" aria-labelledby="name">
+      <canvas id="silk" aria-hidden="true"></canvas>
+      <div class="wrap intro">
+        <div class="intro-text">
+          <h1 id="name"><span>Christopher</span> <span>Mätzel<span class="period">.</span></span></h1>
+          <p class="role">Requirements Engineer</p>
+          <p class="lead">Im Beruf kläre ich, was Software leisten soll. Privat entwickle ich iOS-Apps. Dafür definiere ich die Anforderungen selbst, setze sie in Swift um und teste sie auf dem iPhone.</p>
+          <div class="actions">
+            <a class="pill primary" href="#projekte"><svg aria-hidden="true"><use href="#grid"/></svg>Meine Projekte</a>
+            <button class="pill" data-tour hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour starten</button>
           </div>
         </div>
-        <div class="console-caption">
-          <span data-hero-caption>Krafttraining · Ernährung · Coach</span>
-          <a href="#molfit" data-hero-jump>MolFit ansehen <span aria-hidden="true">↘</span></a>
+        <div class="showcase" aria-label="App-Vorschau" role="group">
+          <div class="arrangement">
+            <a class="device fit" data-place="front" href="#molfit" aria-label="Zum Projekt MolFit"><span class="screen"><img src="assets/coach.png" alt="MolFit mit den Zielringen im Coach" fetchpriority="high"></span></a>
+            <a class="device books" data-place="left" href="#molbooks" aria-label="Zum Projekt MolBooks"><span class="screen"><img src="assets/molbooks-dark-bibliothek.png" alt="MolBooks mit gefülltem Bücherregal"></span></a>
+            <a class="device medi" data-place="right" href="#medimol" aria-label="Zum Projekt MediMol"><span class="screen"><img src="assets/medimol-blister.png" alt="MediMol mit virtuellem Blister"></span></a>
+          </div>
+          <div class="selector" role="group" aria-label="App in den Vordergrund holen" hidden>
+            <button aria-pressed="true"><svg aria-hidden="true"><use href="#fitness"/></svg>MolFit</button>
+            <button aria-pressed="false"><svg aria-hidden="true"><use href="#book"/></svg>MolBooks</button>
+            <button aria-pressed="false"><svg aria-hidden="true"><use href="#capsule"/></svg>MediMol</button>
+          </div>
         </div>
-        <div class="switcher" role="group" aria-label="Projektvorschau wechseln" hidden>
-          <button type="button" aria-pressed="true" data-project="fit">MolFit</button>
-          <button type="button" aria-pressed="false" data-project="books">MolBooks</button>
-          <button type="button" aria-pressed="false" data-project="cloud">MolCloud Wiki</button>
+      </div>
+      <button class="motion" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#pause"/></svg><span>Animation pausieren</span></button>
+    </section>
+    <section class="wrap projects" id="projekte" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Meine Projekte<span>.</span></h2>
+        <nav aria-label="App auswählen"><a href="#molfit">MolFit</a><a href="#molbooks">MolBooks</a><a href="#medimol">MediMol</a></nav>
+      </div>
+      <article id="molfit" class="project fit" aria-labelledby="molfit-title">
+        <div class="summary">
+          <p class="category"><svg aria-hidden="true"><use href="#fitness"/></svg>Training & Ernährung</p>
+          <h3 id="molfit-title">MolFit</h3>
+          <p class="description">Ich plane meine Trainingswoche, protokolliere jeden Satz und sehe im Coach, wie Training und Ernährung zu meinen Zielen passen.</p>
+          <p class="tech">SwiftUI · SwiftData · ActivityKit</p>
+          <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
+          <a class="detail" href="#timer">Wie der Pausentimer funktioniert</a>
+        </div>
+        <div class="gallery" role="group" aria-label="MolFit Aufnahmen">
+          <div class="stage">
+            <a class="device secondary" href="assets/coach.png" aria-label="Nächste Ansicht">
+              <span class="screen"><img src="assets/coach.png" loading="lazy" alt=""></span>
+            </a>
+            <a class="device focus" href="assets/training.png" aria-label="MolFit · Training vergrößern">
+              <span class="screen"><img src="assets/training.png" loading="lazy" alt="MolFit · Training"></span>
+              <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+          </div>
+          <div class="controls" hidden>
+            <button class="round" data-step="-1" aria-label="MolFit zurück"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+            <div aria-live="polite"><strong>Training</strong><span>1 / 6</span></div>
+            <button class="round" data-step="1" aria-label="MolFit weiter"><svg aria-hidden="true"><use href="#next"/></svg></button>
+          </div>
+          <details class="shots">
+            <summary>Alle Aufnahmen</summary>
+            <div>
+              <a href="assets/training.png" data-caption="Gewichte, Wiederholungen und die Pause zwischen zwei Sätzen.">Training</a>
+              <a href="assets/coach.png" data-caption="Training, Ernährung und Wochenziele auf einen Blick.">Coach</a>
+              <a href="assets/trainingsplaene.png" data-caption="Einheiten und Übungen für die nächste Trainingswoche.">Trainingspläne</a>
+              <a href="assets/heute.png" data-caption="Das nächste Training und die bisherigen Mahlzeiten.">Heute</a>
+              <a href="assets/ernaehrung.png" data-caption="Kalorien und Makronährstoffe im Tagesverlauf.">Ernährung</a>
+              <a href="assets/profil.png" data-caption="Darstellung, Pausentimer und Datensicherung.">Profil</a>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="molbooks" class="project books" aria-labelledby="molbooks-title">
+        <div class="summary">
+          <p class="category"><svg aria-hidden="true"><use href="#book"/></svg>Bücher & Lesestatistik</p>
+          <h3 id="molbooks-title">MolBooks</h3>
+          <p class="description">Ein Scan bringt die passende Ausgabe ins digitale Regal. Beim Lesen halte ich fest, wie weit ich gekommen bin und wie viel Zeit ich mit einem Buch verbracht habe.</p>
+          <p class="tech">SwiftUI · SwiftData · VisionKit</p>
+          <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
+          <a class="detail" href="#katalog">Wie ich Katalogdaten zusammenführe</a>
+        </div>
+        <div class="gallery" role="group" aria-label="MolBooks Aufnahmen">
+          <div class="stage">
+            <a class="device secondary" href="assets/molbooks-dark-detail.png" aria-label="Nächste Ansicht">
+              <span class="screen"><img src="assets/molbooks-dark-detail.png" loading="lazy" alt=""></span>
+            </a>
+            <a class="device focus" href="assets/molbooks-bibliothek.png" aria-label="MolBooks · Bibliothek vergrößern">
+              <span class="screen"><img src="assets/molbooks-bibliothek.png" loading="lazy" alt="MolBooks · Bibliothek"></span>
+              <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+          </div>
+          <div class="controls" hidden>
+            <button class="round" data-step="-1" aria-label="MolBooks zurück"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+            <div aria-live="polite"><strong>Bibliothek</strong><span>1 / 10</span></div>
+            <button class="round" data-step="1" aria-label="MolBooks weiter"><svg aria-hidden="true"><use href="#next"/></svg></button>
+          </div>
+          <details class="shots">
+            <summary>Alle Aufnahmen</summary>
+            <div>
+              <a href="assets/molbooks-bibliothek.png" data-caption="Bücherregal mit Lesestatus und Filtern.">Bibliothek</a>
+              <a href="assets/molbooks-dark-detail.png" data-caption="Fortschritt, Lesetimer und Bewertung für ein Buch.">Buchdetails</a>
+              <a href="assets/molbooks-suche.png" data-caption="Suche nach Titel, Autor oder ISBN.">Katalogsuche</a>
+              <a href="assets/molbooks-entdecken.png" data-caption="Empfehlungen und Neuerscheinungen nach Genre.">Entdecken</a>
+              <a href="assets/molbooks-timer.png" data-caption="Die aktuelle Sitzung mit Buchcover und verstrichener Zeit.">Lesetimer</a>
+              <a href="assets/molbooks-leseverlauf.png" data-caption="Seiten und Dauer der einzelnen Lesesitzungen.">Leseverlauf</a>
+              <a href="assets/molbooks-statistik.png" data-caption="Bücher und Leseminuten im laufenden Jahr.">Leseziele</a>
+              <a href="assets/molbooks-dark-statistik.png" data-caption="Die Jahresstatistik in der dunklen Ansicht.">Nachtmodus</a>
+              <a href="assets/molbooks-dark-bibliothek.png" data-caption="Die Bibliothek mit dunklem Hintergrund.">Nachtbibliothek</a>
+              <a href="assets/molbooks-jahresrueckblick.png" data-caption="Ein Rückblick auf das persönliche Lesejahr.">Jahresrückblick</a>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article id="medimol" class="project medi" aria-labelledby="medimol-title">
+        <div class="summary">
+          <p class="category"><svg aria-hidden="true"><use href="#capsule"/></svg>Erinnerungen & Dokumentation</p>
+          <h3 id="medimol-title">MediMol</h3>
+          <p class="description">MediMol erinnert an die Pille und dokumentiert bestätigte Einnahmen im Kalender. Die Daten liegen lokal auf dem iPhone. Die App funktioniert auch offline.</p>
+          <p class="tech">SwiftUI · SwiftData · App Intents</p>
+          <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
+          <a class="detail" href="#dosis">Wie ich doppelte Einträge verhindere</a>
+        </div>
+        <div class="gallery" role="group" aria-label="MediMol Aufnahmen">
+          <div class="stage">
+            <a class="device secondary" href="assets/medimol-blister.png" aria-label="Nächste Ansicht">
+              <span class="screen"><img src="assets/medimol-blister.png" loading="lazy" alt=""></span>
+            </a>
+            <a class="device focus" href="assets/medimol-kalender.png" aria-label="MediMol · Kalender vergrößern">
+              <span class="screen"><img src="assets/medimol-kalender.png" loading="lazy" alt="MediMol · Kalender"></span>
+              <span class="expand"><svg aria-hidden="true"><use href="#expand"/></svg></span>
+            </a>
+          </div>
+          <div class="controls" hidden>
+            <button class="round" data-step="-1" aria-label="MediMol zurück"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+            <div aria-live="polite"><strong>Kalender</strong><span>1 / 9</span></div>
+            <button class="round" data-step="1" aria-label="MediMol weiter"><svg aria-hidden="true"><use href="#next"/></svg></button>
+          </div>
+          <details class="shots">
+            <summary>Alle Aufnahmen</summary>
+            <div>
+              <a href="assets/medimol-kalender.png" data-caption="Dokumentierte Einnahmen im Monatskalender.">Kalender</a>
+              <a href="assets/medimol-blister.png" data-caption="Der aktuelle Tag und die Einträge der Packung.">Blister</a>
+              <a href="assets/medimol-statistik.png" data-caption="Bestätigungen und Uhrzeiten in der Übersicht.">Statistik</a>
+              <a href="assets/medimol-erinnerungen.png" data-caption="Zeitpunkt und Abstände der Folgeerinnerungen.">Erinnerungen</a>
+              <a href="assets/medimol-reisen.png" data-caption="Auswahl zwischen Heimatzeit und Ortszeit.">Reisemodus</a>
+              <a href="assets/medimol-diskretion.png" data-caption="App-Sperre, Sichtschutz und neutrale Mitteilungen.">Privatsphäre</a>
+              <a href="assets/medimol-light-blister.png" data-caption="Die Packung in der hellen Darstellung.">Heller Blister</a>
+              <a href="assets/medimol-light-kalender.png" data-caption="Monatsübersicht mit hellem Farbschema.">Heller Kalender</a>
+              <a href="assets/medimol-farbwelten.png" data-caption="Acht Farbvarianten zur Auswahl.">Farbwelten</a>
+            </div>
+          </details>
+        </div>
+      </article>
+      <p class="note">Alle Aufnahmen zeigen die iOS-Apps mit Beispieldaten.</p>
+    </section>
+    <section class="workflow" id="arbeitsweise" aria-labelledby="work-title">
+      <div class="wrap">
+        <p class="eyebrow">Arbeitsweise</p>
+        <h2 id="work-title">Wie ich Anforderungen prüfe<span>.</span></h2>
+        <div class="cases">
+          <div class="case-picker">
+            <div class="case-list" role="group" aria-label="Beispiel wählen" hidden>
+              <button aria-pressed="true" aria-controls="timer"><svg aria-hidden="true"><use href="#fitness"/></svg>Pausentimer</button>
+              <button aria-pressed="false" aria-controls="katalog"><svg aria-hidden="true"><use href="#book"/></svg>Katalogsuche</button>
+              <button aria-pressed="false" aria-controls="dosis"><svg aria-hidden="true"><use href="#capsule"/></svg>Bestätigung</button>
+            </div>
+            <div class="trace" aria-hidden="true" hidden>
+              <div class="fit"><span>02:00<small>Start</small></span><i></i><span>01:30<small>Stopp</small></span><i></i><span>01:30<small>Weiter</small></span></div>
+              <div class="books"><span>2<small>Quellen</small></span><i></i><span>1<small>ISBN</small></span><i></i><span>1<small>Treffer</small></span></div>
+              <div class="medi"><span>2<small>Aktionen</small></span><i></i><span>1<small>Kennung</small></span><i></i><span>1<small>Eintrag</small></span></div>
+            </div>
+          </div>
+          <div class="case-body" aria-live="polite">
+            <article id="timer" class="fit">
+              <p class="category">MolFit · Zeitsteuerung</p>
+              <h3>Wie viel Pause bleibt nach einer Unterbrechung?</h3>
+              <p>Der Timer lässt sich auch auf dem Sperrbildschirm anhalten. Nach dem Fortsetzen soll auf beiden Anzeigen dieselbe Restzeit stehen.</p>
+              <dl>
+                <dt>Umsetzung</dt><dd>Solange der Timer läuft, zählt der Endzeitpunkt. Beim Anhalten speichert MolFit die übrigen Sekunden. Beim Fortsetzen berechnet es daraus ein neues Ende.</dd>
+                <dt>Testfall</dt><dd>Ich halte eine zweiminütige Pause nach 30 Sekunden an. Selbst wenn ich erst zehn Minuten später fortsetze, bleiben 90 Sekunden.</dd>
+              </dl>
+            </article>
+            <article id="katalog" class="books">
+              <p class="category">MolBooks · Datenintegration</p>
+              <h3>Welche Angaben gehören zur selben Buchausgabe?</h3>
+              <p>Die Deutsche Nationalbibliothek liefert Seitenzahl und Reihe, Open Library das Cover. In der Suche möchte ich die Ausgabe einmal sehen, mit allen drei Angaben.</p>
+              <dl>
+                <dt>Umsetzung</dt><dd>MolBooks vereinheitlicht die ISBN auf 13 Stellen und führt Treffer mit gleicher ISBN zusammen. Fehlende Angaben ergänzt die App aus der zweiten Quelle.</dd>
+                <dt>Testfall</dt><dd>Zwei Katalogeinträge für „Fourth Wing“ ergeben einen Treffer. Der Test prüft die 764 Seiten, die Reihe „Flammengeküsst“ und den Link zum Cover.</dd>
+              </dl>
+            </article>
+            <article id="dosis" class="medi">
+              <p class="category">MediMol · Datenkonsistenz</p>
+              <h3>Was passiert beim zweiten Tippen?</h3>
+              <p>Eine Einnahme ist bereits in der App bestätigt. Später wird auch die alte Mitteilung angetippt. Im Verlauf darf die Einnahme nur einmal stehen.</p>
+              <dl>
+                <dt>Umsetzung</dt><dd>Jede geplante Einnahme hat eine eindeutige Kennung aus Plan, Zyklus und Tag. App und Mitteilung beziehen sich damit auf denselben Eintrag.</dd>
+                <dt>Testfall</dt><dd>Im Test bestätige ich dieselbe Einnahme erst über die App, dann über eine alte Mitteilung. Die zweite Bestätigung erkennt MediMol als Duplikat.</dd>
+              </dl>
+            </article>
+          </div>
         </div>
       </div>
     </section>
-
-    <section class="shell projects" id="projekte" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">Meine Projekte</h2>
-        <nav class="project-index" aria-label="Direkt zum Projekt"><a href="#molfit">MolFit</a><a href="#molbooks">MolBooks</a><a href="#molcloud">MolCloud Wiki</a></nav>
+    <section id="ueber-mich" class="wrap about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">Über mich</p>
+        <h2 id="about-title">Christopher <br>Mätzel<span>.</span></h2>
       </div>
-
-      <article class="feature feature-fit" id="molfit" aria-labelledby="fit-title">
-        <div class="feature-copy">
-          <p class="eyebrow">iOS · Fitness</p>
-          <h3 id="fit-title">MolFit</h3>
-          <p class="feature-lead">Welche Fortschritte mache ich beim Training?</p>
-          <p>Ich protokolliere jeden Satz direkt am Gerät. Später sehe ich, wie sich Gewichte und Wiederholungen von Einheit zu Einheit verändern.</p>
-          <ul class="stack" aria-label="Technologien"><li>SwiftUI</li><li>SwiftData</li><li>ActivityKit</li></ul>
-          <details>
-            <summary>Was passiert beim Gerätewechsel?</summary>
-            <p>Gewichte an zwei Geräten sind schwer vergleichbar. Deshalb führt jede Variante eine eigene Historie. Wechsle ich das Gerät, bleiben frühere Sätze ihrem ursprünglichen Gerät zugeordnet.</p>
-          </details>
-        </div>
-        <div class="project-stage fit-stage">
-          <div class="gallery" data-gallery role="region" aria-label="MolFit iPhone-Aufnahmen">
-            <div class="gallery-heading">
-              <span class="eyebrow">iPhone-Aufnahmen</span>
-              <span data-count>01 / 06</span>
-            </div>
-            <div class="gallery-frames">
-              <img class="gallery-side side-prev" src="assets/profil.png" alt="" width="620" height="1348" loading="lazy" decoding="async" data-side="-1" aria-hidden="true">
-              <a class="project-shot phone" href="assets/coach.png" data-enlarge aria-label="MolFit · Coach vergrößern">
-                <img class="gallery-primary" src="assets/coach.png" alt="MolFit · Coach" width="620" height="1348" loading="lazy" decoding="async">
-              </a>
-              <img class="gallery-side side-next" src="assets/training.png" alt="" width="620" height="1348" loading="lazy" decoding="async" data-side="1" aria-hidden="true">
-              <button type="button" class="gallery-arrow arrow-prev" data-step="-1" aria-label="Vorherige MolFit-Ansicht" hidden>‹</button>
-              <button type="button" class="gallery-arrow arrow-next" data-step="1" aria-label="Nächste MolFit-Ansicht" hidden>›</button>
-            </div>
-            <div class="gallery-caption">
-              <div><strong data-title>Coach</strong><p data-caption-text>Kurs-Score, Training und Ernährung in der Wochenübersicht.</p></div>
-              <button type="button" class="gallery-play" data-play aria-pressed="false" hidden>▶ Slideshow</button>
-            </div>
-            <div class="gallery-controls" role="group" aria-label="MolFit-Ansicht wechseln" hidden>
-                <button type="button" aria-pressed="true" data-image="assets/coach.png" data-caption="Kurs-Score, Training und Ernährung in der Wochenübersicht.">Coach</button>
-                <button type="button" aria-pressed="false" data-image="assets/training.png" data-caption="Gewichte, Wiederholungen und Sätze im laufenden Workout.">Training</button>
-                <button type="button" aria-pressed="false" data-image="assets/trainingsplaene.png" data-caption="Trainingspläne mit Einheiten und den zugehörigen Übungen.">Trainingspläne</button>
-                <button type="button" aria-pressed="false" data-image="assets/heute.png" data-caption="Nächstes Training, Kalorien und Makros auf einen Blick.">Heute</button>
-                <button type="button" aria-pressed="false" data-image="assets/ernaehrung.png" data-caption="Mahlzeiten und verbleibende Makros im Ernährungstagebuch.">Ernährung</button>
-                <button type="button" aria-pressed="false" data-image="assets/profil.png" data-caption="Akzentfarben, Pausentimer und Datensicherung.">Profil</button>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="feature feature-books" id="molbooks" aria-labelledby="books-title">
-        <div class="feature-copy">
-          <p class="eyebrow">iOS · Lesen</p>
-          <h3 id="books-title">MolBooks</h3>
-          <p class="feature-lead">Vom Bücherregal zum Jahresrückblick.</p>
-          <p>Per ISBN-Scan finde ich die passende Ausgabe. Der Timer erfasst meine Lesezeit, die Jahresansicht zeigt, welche Bücher mich begleitet haben.</p>
-          <ul class="stack" aria-label="Technologien"><li>SwiftUI</li><li>SwiftData</li><li>VisionKit</li></ul>
-          <details>
-            <summary>Woran erkennt MolBooks dasselbe Buch?</summary>
-            <p>Ein Scan kann Treffer aus mehreren Katalogen liefern. Die ISBN entscheidet, welche Treffer zur selben Ausgabe gehören. So erscheint sie in der Suche nur einmal.</p>
-          </details>
-        </div>
-        <div class="project-stage books-stage">
-          <div class="gallery" data-gallery role="region" aria-label="MolBooks iPhone-Aufnahmen">
-            <div class="gallery-heading">
-              <span class="eyebrow">iPhone-Aufnahmen</span>
-              <span data-count>01 / 08</span>
-            </div>
-            <div class="gallery-frames">
-              <img class="gallery-side side-prev" src="assets/molbooks-nachtbibliothek.png" alt="" width="560" height="1059" loading="lazy" decoding="async" data-side="-1" aria-hidden="true">
-              <a class="project-shot books-shot" href="assets/molbooks-bibliothek.png" data-enlarge aria-label="MolBooks · Bibliothek vergrößern">
-                <img class="gallery-primary" src="assets/molbooks-bibliothek.png" alt="MolBooks · Bibliothek" width="560" height="1059" loading="lazy" decoding="async">
-              </a>
-              <img class="gallery-side side-next" src="assets/molbooks-entdecken.png" alt="" width="560" height="1059" loading="lazy" decoding="async" data-side="1" aria-hidden="true">
-              <button type="button" class="gallery-arrow arrow-prev" data-step="-1" aria-label="Vorherige MolBooks-Ansicht" hidden>‹</button>
-              <button type="button" class="gallery-arrow arrow-next" data-step="1" aria-label="Nächste MolBooks-Ansicht" hidden>›</button>
-            </div>
-            <div class="gallery-caption">
-              <div><strong data-title>Bibliothek</strong><p data-caption-text>Bücherregal mit Lesestatus, Filtern und Sortierung.</p></div>
-              <button type="button" class="gallery-play" data-play aria-pressed="false" hidden>▶ Slideshow</button>
-            </div>
-            <div class="gallery-controls" role="group" aria-label="MolBooks-Ansicht wechseln" hidden>
-                <button type="button" aria-pressed="true" data-image="assets/molbooks-bibliothek.png" data-caption="Bücherregal mit Lesestatus, Filtern und Sortierung.">Bibliothek</button>
-                <button type="button" aria-pressed="false" data-image="assets/molbooks-entdecken.png" data-caption="Buchempfehlungen und Neuerscheinungen nach Genre.">Entdecken</button>
-                <button type="button" aria-pressed="false" data-image="assets/molbooks-timer.png" data-caption="Aktuelle Lesesitzung mit laufender Zeitmessung.">Lesetimer</button>
-                <button type="button" aria-pressed="false" data-image="assets/molbooks-leseverlauf.png" data-caption="Sitzungen, Fortschritt und frühere Lesedurchgänge eines Buchs.">Leseverlauf</button>
-                <button type="button" aria-pressed="false" data-image="assets/molbooks-pergament.png" data-caption="Jahresziel und Leseminuten in der Statistikansicht.">Leseziele</button>
-                <button type="button" aria-pressed="false" data-image="assets/molbooks-statistik-details.png" data-caption="Seiten, Lesetempo und Verlauf im Jahresüberblick.">Statistik</button>
-                <button type="button" aria-pressed="false" data-image="assets/molbooks-nachtlicht.png" data-caption="Lesestatistik im dunklen Nachtlicht-Design.">Statistik bei Nacht</button>
-                <button type="button" aria-pressed="false" data-image="assets/molbooks-nachtbibliothek.png" data-caption="Das Bücherregal im dunklen Nachtlicht-Design.">Bibliothek bei Nacht</button>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="feature feature-cloud" id="molcloud" aria-labelledby="cloud-title">
-        <div class="feature-copy">
-          <p class="eyebrow">Web-App · Infrastruktur</p>
-          <h3 id="cloud-title">MolCloud Wiki</h3>
-          <p class="feature-lead">Welche Dienste hängen an diesem Gateway?</p>
-          <p>Ein Klick zeigt die Netzwege. Beim Hineinzoomen öffnet sich der Host und gibt den Blick auf seine Dienste und deren Komponenten frei.</p>
-          <ul class="stack" aria-label="Technologien"><li>JavaScript</li><li>Python</li><li>Docker</li></ul>
-          <details>
-            <summary>Wann werden Verbindungen sichtbar?</summary>
-            <p>In der Gesamtansicht brauche ich Orientierung. Wähle ich ein System aus, sehe ich genau seine Verbindungen. Die Zoomstufe bestimmt, wie viel vom Innenleben sichtbar wird.</p>
-          </details>
-        </div>
-        <figure class="cloud-film" data-cloud-film>
-          <video controls muted playsinline preload="none" poster="assets/molcloud-zoom.jpg" width="1280" height="720"
-                 aria-label="MolCloud Wiki – semantische Zoomfahrt durch eine Beispielarchitektur" aria-describedby="cloud-film-caption">
-            <source src="assets/molcloud-zoom.mp4" type="video/mp4">
-            <track default kind="chapters" src="assets/molcloud-kapitel.vtt" srclang="de" label="Zoomstufen">
-            <a href="assets/molcloud-zoom.mp4">Zoomfahrt als MP4 öffnen</a>
-          </video>
-          <figcaption class="film-caption" id="cloud-film-caption">
-            <p><strong>Semantischer Zoom</strong><span>22 Sekunden · Originale Kartenlogik mit fiktivem Inventar</span></p>
-            <div class="film-chapters" role="group" aria-label="Video-Kapitel" hidden>
-              <button type="button" aria-current="true" data-time="0"><img src="assets/atlas-uebersicht.jpg" width="336" height="189" loading="lazy" alt=""><span>Übersicht</span><small>0:00</small></button>
-              <button type="button" data-time="3"><img src="assets/atlas-verbindungen.jpg" width="336" height="189" loading="lazy" alt=""><span>Verbindungen</span><small>0:03</small></button>
-              <button type="button" data-time="6.4"><img src="assets/atlas-gateway.jpg" width="336" height="189" loading="lazy" alt=""><span>Gateway</span><small>0:06</small></button>
-              <button type="button" data-time="10.6"><img src="assets/atlas-host.jpg" width="336" height="189" loading="lazy" alt=""><span>Cloud-Host</span><small>0:10</small></button>
-              <button type="button" data-time="14.7"><img src="assets/atlas-api.jpg" width="336" height="189" loading="lazy" alt=""><span>API</span><small>0:14</small></button>
-            </div>
-          </figcaption>
-        </figure>
-      </article>
-    </section>
-
-    <section class="shell about" id="ueber-mich" aria-labelledby="about-title">
-      <div><p class="eyebrow">Über mich</p><h2 id="about-title">Warum ich selbst baue.</h2></div>
-      <div class="about-copy">
-        <p>Als Requirements Engineer frage ich, was jemand mit einer Funktion erreichen will. Bei meinen privaten Projekten muss ich die Antwort selbst geben und später mit der Entscheidung leben.</p>
-        <p>Beim Bauen merke ich schnell, welche Fragen ich vorher übersehen habe. Diese Erfahrung hilft mir im Beruf, genauer nachzufragen und technische Entscheidungen besser einzuordnen.</p>
-        <a class="button button-quiet" id="kontakt" href="https://github.com/cozymol">Chris · cozymol auf GitHub <span aria-hidden="true">↗</span></a>
+      <div>
+        <p>Nach Feierabend entwickle ich iOS-Apps und betreibe meine eigene Cloud. Am liebsten arbeite ich an Funktionen, die ich selbst jeden Tag nutze.</p>
+        <p>Wenn ich nach ein paar Tagen eine Funktion wieder umbaue, interessiert mich, welche Frage ich am Anfang übersehen habe. Das hilft mir als Requirements Engineer, mit Fachbereichen und Entwicklung früh über Sonderfälle zu sprechen und gemeinsam festzulegen, woran wir eine gute Lösung erkennen.</p>
+        <a class="pill primary" href="https://github.com/cozymol"><svg aria-hidden="true"><use href="#github"/></svg>Mein GitHub-Profil</a>
       </div>
     </section>
   </main>
-  <footer class="shell footer"><a class="brand" href="#start"><span class="mark" aria-hidden="true">cm.</span> cozymol</a><a href="#start">Nach oben ↑</a></footer>
-
-  <dialog class="image-dialog" aria-labelledby="viewer-title">
-    <form method="dialog"><button class="dialog-close" aria-label="App-Ansicht schließen">×</button></form>
-    <p class="viewer-label" data-viewer-project></p>
-    <div class="dialog-preview"><img alt=""></div>
-    <div class="viewer-controls">
-      <button type="button" data-viewer-step="-1" aria-label="Vorherige Aufnahme">‹</button>
-      <div aria-live="polite"><strong id="viewer-title"></strong><p data-viewer-caption></p></div>
-      <button type="button" data-viewer-step="1" aria-label="Nächste Aufnahme">›</button>
+  <footer class="wrap"><a class="logo" href="#start" aria-label="Christopher Mätzel – Startseite">CM<span>.</span></a><a href="#start">Nach oben</a></footer>
+  <dialog aria-labelledby="viewer-title">
+    <div class="cinema">
+      <div class="movie-bar">
+        <span class="movie-name"></span>
+        <button class="round" data-close aria-label="Galerie schließen" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="movie-stage">
+        <button class="round" data-step="-1" aria-label="Vorherige Aufnahme"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+        <button class="movie-side before" aria-label="Vorige Vorschau öffnen" tabindex="-1">
+          <span class="device"><span class="screen"><img alt=""></span></span>
+        </button>
+        <div class="device movie-current"><span class="screen"><img alt=""></span></div>
+        <button class="movie-side after" aria-label="Folgende Vorschau öffnen" tabindex="-1">
+          <span class="device"><span class="screen"><img alt=""></span></span>
+        </button>
+        <button class="round" data-step="1" aria-label="Nächste Aufnahme"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      </div>
+      <div class="movie-info">
+        <div><h2 id="viewer-title"></h2><p></p></div>
+        <button class="round" data-play aria-label="Abspielen"><svg aria-hidden="true"><use href="#play"/></svg></button>
+      </div>
+      <div class="timeline" role="group" aria-label="Aufnahme auswählen"></div>
     </div>
   </dialog>
 </body>

@@ -1,7 +1,19 @@
-# Portfolio von Chris (cozymol)
+# Christopher Mätzel · Requirements Engineer
 
-Statische Website für GitHub Pages. Die Projekttexte und Aufnahmen stehen in `index.html`. `style.css` enthält das Layout und berücksichtigt reduzierte Bewegung. `main.js` steuert die Projektbühne, die Slideshow-Galerien und die Kapitel des MolCloud-Films. Die iPhone-Aufnahmen zeigen Beispieldaten. Der Film verwendet ein fiktives Inventar, verarbeitet mit MolClouds eigener Kartenlogik.
+[Portfolio öffnen](https://cozymol.github.io/)
 
-Für eine lokale Vorschau `index.html` öffnen oder im Projektverzeichnis `python3 -m http.server 8080` ausführen und `http://localhost:8080` aufrufen.
+[![Christopher Mätzel mit MolFit, MolBooks und MediMol](assets/portfolio.jpg)](https://cozymol.github.io/)
 
-GitHub Pages verwendet `main` und den Ordner `/` als Quelle. Die Datei `.nojekyll` sorgt dafür, dass die statischen Dateien direkt ausgeliefert werden.
+Drei eigene iOS-Projekte mit Aufnahmen aus dem Simulator und Beispieldaten. Zu jeder App gibt es eine Anforderung, die technische Entscheidung und einen konkreten Testfall.
+
+- [MolFit](https://cozymol.github.io/#molfit) · Pausentimer in der App und auf dem Sperrbildschirm
+- [MolBooks](https://cozymol.github.io/#molbooks) · Buchdaten aus mehreren Katalogen zusammenführen
+- [MediMol](https://cozymol.github.io/#medimol) · Doppelte Bestätigungen erkennen
+
+## Lokale Vorschau
+
+Im Projektordner `python3 -m http.server 8080 --bind 127.0.0.1` ausführen und [die Vorschau öffnen](http://127.0.0.1:8080/).
+
+Die Inhalte und Bildfolgen stehen in `index.html`. Die App-Tour verwendet dieselben Aufnahmen wie die Projektgalerien. `main.js` steuert die Navigation, die Galerien und die Testfälle. `light.js` zeichnet die animierten Lichtbahnen und berücksichtigt die Systemeinstellung für reduzierte Bewegung. Die Schrift [Geist](assets/geist-license.txt) wird lokal ausgeliefert.
+
+GitHub Pages veröffentlicht den Stammordner von `main` direkt über `.nojekyll`.
