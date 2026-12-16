@@ -5,22 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070914">
   <title>Christopher Mätzel · Requirements Engineer</title>
-  <meta name="description" content="Ich bin Christopher Mätzel, Requirements Engineer. An meinen iOS-Apps MolFit, MolBooks und MediMol zeige ich, wie ich Anforderungen in Software übersetze und teste.">
+  <meta name="description" content="Christopher Mätzel, Requirements Engineer. In meiner Freizeit entwickle ich MolFit, MolBooks und MediMol. Hier zeige ich die Apps und ein paar Details aus der Entwicklung.">
   <link rel="canonical" href="https://cozymol.github.io/">
   <meta property="og:url" content="https://cozymol.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="Christopher Mätzel · Requirements Engineer">
-  <meta property="og:description" content="Drei eigene iOS-Apps und die Entscheidungen hinter MolFit, MolBooks und MediMol.">
-  <meta property="og:image" content="https://cozymol.github.io/assets/portfolio.jpg">
+  <meta property="og:description" content="In meiner Freizeit entwickle ich Apps fürs iPhone. Hier zeige ich MolFit, MolBooks und MediMol.">
+  <meta property="og:image" content="https://cozymol.github.io/assets/portfolio.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Christopher Mätzel, Requirements Engineer. MolFit, MolBooks und MediMol auf dem iPhone.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/cm.svg" type="image/svg+xml">
   <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=10">
-  <script defer src="main.js?v=10"></script>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script defer src="main.js?v=11"></script>
   <script defer src="light.js?v=10"></script>
 </head>
 <body>
@@ -43,7 +43,10 @@
   <a class="skip" href="#projekte">Zu den Projekten</a>
   <header>
     <div class="wrap bar">
-      <a class="logo" href="#start" aria-label="Christopher Mätzel – Startseite">CM<span>.</span></a>
+      <a class="identity" href="#start" aria-label="Christopher Mätzel, Requirements Engineer – Startseite">
+        <span class="logo" aria-hidden="true">CM<span>.</span></span>
+        <span class="signature">Christopher Mätzel<small>Requirements Engineer</small></span>
+      </a>
       <nav id="nav" aria-label="Hauptnavigation">
         <a href="#projekte">Projekte</a>
         <a href="#arbeitsweise">Arbeitsweise</a>
@@ -54,13 +57,12 @@
     </div>
   </header>
   <main>
-    <section class="hero" id="start" aria-labelledby="name">
+    <section class="hero" id="start" aria-labelledby="intro-title">
       <canvas id="silk" aria-hidden="true"></canvas>
       <div class="wrap intro">
         <div class="intro-text">
-          <h1 id="name"><span>Christopher</span> <span>Mätzel<span class="period">.</span></span></h1>
-          <p class="role">Requirements Engineer</p>
-          <p class="lead">Im Beruf kläre ich, was Software leisten soll. Privat entwickle ich iOS-Apps. Dafür definiere ich die Anforderungen selbst, setze sie in Swift um und teste sie auf dem iPhone.</p>
+          <h1 id="intro-title"><span>Was ich sonst</span> <span>noch mache.</span></h1>
+          <p class="lead">In meiner Freizeit entwickle ich Apps fürs iPhone. Wie gut ich meine eigenen Anforderungen formuliert habe, merke ich spätestens, wenn ich sie in Swift umsetze.</p>
           <div class="actions">
             <a class="pill primary" href="#projekte"><svg aria-hidden="true"><use href="#grid"/></svg>Meine Projekte</a>
             <button class="pill" data-tour hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour starten</button>
@@ -90,10 +92,10 @@
         <div class="summary">
           <p class="category"><svg aria-hidden="true"><use href="#fitness"/></svg>Training & Ernährung</p>
           <h3 id="molfit-title">MolFit</h3>
-          <p class="description">Ich plane meine Trainingswoche, protokolliere jeden Satz und sehe im Coach, wie Training und Ernährung zu meinen Zielen passen.</p>
+          <p class="description">Zwischen zwei Sätzen im Studio will ich kurz Gewicht und Wiederholungen eintragen und das iPhone wieder weglegen. Wie viel Pause mir bleibt, sehe ich auf dem Sperrbildschirm.</p>
           <p class="tech">SwiftUI · SwiftData · ActivityKit</p>
           <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
-          <a class="detail" href="#timer">Wie der Pausentimer funktioniert</a>
+          <a class="detail" href="#timer">Warum der Timer eine Endzeit braucht</a>
         </div>
         <div class="gallery" role="group" aria-label="MolFit Aufnahmen">
           <div class="stage">
@@ -113,24 +115,24 @@
           <details class="shots">
             <summary>Alle Aufnahmen</summary>
             <div>
-              <a href="assets/training.png" data-caption="Gewichte, Wiederholungen und die Pause zwischen zwei Sätzen.">Training</a>
-              <a href="assets/coach.png" data-caption="Training, Ernährung und Wochenziele auf einen Blick.">Coach</a>
-              <a href="assets/trainingsplaene.png" data-caption="Einheiten und Übungen für die nächste Trainingswoche.">Trainingspläne</a>
-              <a href="assets/heute.png" data-caption="Das nächste Training und die bisherigen Mahlzeiten.">Heute</a>
-              <a href="assets/ernaehrung.png" data-caption="Kalorien und Makronährstoffe im Tagesverlauf.">Ernährung</a>
-              <a href="assets/profil.png" data-caption="Darstellung, Pausentimer und Datensicherung.">Profil</a>
+              <a href="assets/training.png" data-caption="Nach jedem Satz trage ich Gewicht und Wiederholungen ein.">Training</a>
+              <a href="assets/coach.png" data-caption="Im Coach sehe ich, welche meiner Wochenziele noch offen sind.">Coach</a>
+              <a href="assets/trainingsplaene.png" data-caption="Zu jedem Plan gehören die Trainingstage und die Übungen.">Trainingspläne</a>
+              <a href="assets/heute.png" data-caption="Für das heutige Pull-Training sind acht Übungen mit insgesamt 24 Sätzen geplant.">Heute</a>
+              <a href="assets/ernaehrung.png" data-caption="So verteilen sich die Kalorien auf die einzelnen Mahlzeiten.">Ernährung</a>
+              <a href="assets/profil.png" data-caption="Hier lässt sich der Ton am Ende der Pause vorab anhören.">Profil</a>
             </div>
           </details>
         </div>
       </article>
       <article id="molbooks" class="project books" aria-labelledby="molbooks-title">
         <div class="summary">
-          <p class="category"><svg aria-hidden="true"><use href="#book"/></svg>Bücher & Lesestatistik</p>
+          <p class="category"><svg aria-hidden="true"><use href="#book"/></svg>Bibliothek & Lesetimer</p>
           <h3 id="molbooks-title">MolBooks</h3>
-          <p class="description">Ein Scan bringt die passende Ausgabe ins digitale Regal. Beim Lesen halte ich fest, wie weit ich gekommen bin und wie viel Zeit ich mit einem Buch verbracht habe.</p>
+          <p class="description">Wie lange habe ich eigentlich für dieses Buch gebraucht? MolBooks merkt sich für jeden Leseabend, wie viel Zeit vergangen ist und bis zu welcher Seite ich gekommen bin.</p>
           <p class="tech">SwiftUI · SwiftData · VisionKit</p>
           <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
-          <a class="detail" href="#katalog">Wie ich Katalogdaten zusammenführe</a>
+          <a class="detail" href="#katalog">Ein Buch aus zwei Katalogen</a>
         </div>
         <div class="gallery" role="group" aria-label="MolBooks Aufnahmen">
           <div class="stage">
@@ -150,28 +152,28 @@
           <details class="shots">
             <summary>Alle Aufnahmen</summary>
             <div>
-              <a href="assets/molbooks-bibliothek.png" data-caption="Bücherregal mit Lesestatus und Filtern.">Bibliothek</a>
-              <a href="assets/molbooks-dark-detail.png" data-caption="Fortschritt, Lesetimer und Bewertung für ein Buch.">Buchdetails</a>
-              <a href="assets/molbooks-suche.png" data-caption="Suche nach Titel, Autor oder ISBN.">Katalogsuche</a>
-              <a href="assets/molbooks-entdecken.png" data-caption="Empfehlungen und Neuerscheinungen nach Genre.">Entdecken</a>
-              <a href="assets/molbooks-timer.png" data-caption="Die aktuelle Sitzung mit Buchcover und verstrichener Zeit.">Lesetimer</a>
-              <a href="assets/molbooks-leseverlauf.png" data-caption="Seiten und Dauer der einzelnen Lesesitzungen.">Leseverlauf</a>
-              <a href="assets/molbooks-statistik.png" data-caption="Bücher und Leseminuten im laufenden Jahr.">Leseziele</a>
-              <a href="assets/molbooks-dark-statistik.png" data-caption="Die Jahresstatistik in der dunklen Ansicht.">Nachtmodus</a>
-              <a href="assets/molbooks-dark-bibliothek.png" data-caption="Die Bibliothek mit dunklem Hintergrund.">Nachtbibliothek</a>
-              <a href="assets/molbooks-jahresrueckblick.png" data-caption="Ein Rückblick auf das persönliche Lesejahr.">Jahresrückblick</a>
+              <a href="assets/molbooks-bibliothek.png" data-caption="Im Regal kann ich nach Büchern filtern, die ich gerade lese.">Bibliothek</a>
+              <a href="assets/molbooks-dark-detail.png" data-caption="Aus dem bisherigen Lesetempo schätzt MolBooks, wie lange die übrigen 628 Seiten dauern.">Buchdetails</a>
+              <a href="assets/molbooks-suche.png" data-caption="Für die Suche reichen ein paar Wörter aus dem Titel und der Name der Autorin.">Katalogsuche</a>
+              <a href="assets/molbooks-entdecken.png" data-caption="Was gibt es Neues in meinen Lieblingsgenres?">Entdecken</a>
+              <a href="assets/molbooks-timer.png" data-caption="Am Ende der Lesezeit trage ich ein, bis zu welcher Seite ich gekommen bin.">Lesetimer</a>
+              <a href="assets/molbooks-leseverlauf.png" data-caption="Jeder Leseabend hat seinen eigenen Eintrag.">Leseverlauf</a>
+              <a href="assets/molbooks-statistik.png" data-caption="Die fünf gelesenen Bücher kommen zusammen auf 2.438 Seiten.">Leseziele</a>
+              <a href="assets/molbooks-dark-statistik.png" data-caption="So sieht der Jahresstand im Nachtmodus aus.">Nachtmodus</a>
+              <a href="assets/molbooks-dark-bibliothek.png" data-caption="Mit dem Filter „Am Lesen“ finde ich die Bücher wieder, die ich angefangen habe.">Nachtbibliothek</a>
+              <a href="assets/molbooks-jahresrueckblick.png" data-caption="Zum Jahresende kann ich durch mein Lesejahr blättern.">Jahresrückblick</a>
             </div>
           </details>
         </div>
       </article>
       <article id="medimol" class="project medi" aria-labelledby="medimol-title">
         <div class="summary">
-          <p class="category"><svg aria-hidden="true"><use href="#capsule"/></svg>Erinnerungen & Dokumentation</p>
+          <p class="category"><svg aria-hidden="true"><use href="#capsule"/></svg>Pillenerinnerung</p>
           <h3 id="medimol-title">MediMol</h3>
-          <p class="description">MediMol erinnert an die Pille und dokumentiert bestätigte Einnahmen im Kalender. Die Daten liegen lokal auf dem iPhone. Die App funktioniert auch offline.</p>
+          <p class="description">Ein Tipp auf die Erinnerung genügt, um die Einnahme zu bestätigen. Im Kalender lässt sich der Eintrag später prüfen und korrigieren. Dafür braucht MediMol weder ein Konto noch eine Internetverbindung.</p>
           <p class="tech">SwiftUI · SwiftData · App Intents</p>
           <button class="pill primary" data-show hidden><svg aria-hidden="true"><use href="#play"/></svg>App-Tour</button>
-          <a class="detail" href="#dosis">Wie ich doppelte Einträge verhindere</a>
+          <a class="detail" href="#dosis">Was beim zweiten Tippen passiert</a>
         </div>
         <div class="gallery" role="group" aria-label="MediMol Aufnahmen">
           <div class="stage">
@@ -191,25 +193,24 @@
           <details class="shots">
             <summary>Alle Aufnahmen</summary>
             <div>
-              <a href="assets/medimol-kalender.png" data-caption="Dokumentierte Einnahmen im Monatskalender.">Kalender</a>
-              <a href="assets/medimol-blister.png" data-caption="Der aktuelle Tag und die Einträge der Packung.">Blister</a>
-              <a href="assets/medimol-statistik.png" data-caption="Bestätigungen und Uhrzeiten in der Übersicht.">Statistik</a>
-              <a href="assets/medimol-erinnerungen.png" data-caption="Zeitpunkt und Abstände der Folgeerinnerungen.">Erinnerungen</a>
-              <a href="assets/medimol-reisen.png" data-caption="Auswahl zwischen Heimatzeit und Ortszeit.">Reisemodus</a>
-              <a href="assets/medimol-diskretion.png" data-caption="App-Sperre, Sichtschutz und neutrale Mitteilungen.">Privatsphäre</a>
-              <a href="assets/medimol-light-blister.png" data-caption="Die Packung in der hellen Darstellung.">Heller Blister</a>
-              <a href="assets/medimol-light-kalender.png" data-caption="Monatsübersicht mit hellem Farbschema.">Heller Kalender</a>
-              <a href="assets/medimol-farbwelten.png" data-caption="Acht Farbvarianten zur Auswahl.">Farbwelten</a>
+              <a href="assets/medimol-kalender.png" data-caption="Ein Tipp auf ein Datum öffnet die Einträge für diesen Tag.">Kalender</a>
+              <a href="assets/medimol-blister.png" data-caption="Wo in der Packung bin ich gerade?">Blister</a>
+              <a href="assets/medimol-statistik.png" data-caption="Donnerstags weicht die Uhrzeit in diesem Beispiel am stärksten vom Plan ab.">Statistik</a>
+              <a href="assets/medimol-erinnerungen.png" data-caption="Wie oft soll sich die App melden, wenn die Bestätigung noch fehlt?">Erinnerungen</a>
+              <a href="assets/medimol-reisen.png" data-caption="Auf Reisen gilt wahlweise die Uhrzeit zu Hause oder die am Zielort.">Reisemodus</a>
+              <a href="assets/medimol-diskretion.png" data-caption="Wer möchte, kann den Text auf dem Sperrbildschirm neutral halten.">Privatsphäre</a>
+              <a href="assets/medimol-light-blister.png" data-caption="Auch im hellen Blister zeigen kleine Symbole den Status jeder Tablette.">Heller Blister</a>
+              <a href="assets/medimol-light-kalender.png" data-caption="Der Kalender im hellen Modus.">Heller Kalender</a>
+              <a href="assets/medimol-farbwelten.png" data-caption="Für die Oberfläche stehen acht Farben zur Wahl.">Farbwelten</a>
             </div>
           </details>
         </div>
       </article>
-      <p class="note">Alle Aufnahmen zeigen die iOS-Apps mit Beispieldaten.</p>
+      <p class="note">Aufnahmen aus dem iOS-Simulator mit Beispieldaten.</p>
     </section>
     <section class="workflow" id="arbeitsweise" aria-labelledby="work-title">
       <div class="wrap">
-        <p class="eyebrow">Arbeitsweise</p>
-        <h2 id="work-title">Wie ich Anforderungen prüfe<span>.</span></h2>
+        <h2 id="work-title">Wie ich arbeite<span>.</span></h2>
         <div class="cases">
           <div class="case-picker">
             <div class="case-list" role="group" aria-label="Beispiel wählen" hidden>
@@ -226,29 +227,29 @@
           <div class="case-body" aria-live="polite">
             <article id="timer" class="fit">
               <p class="category">MolFit · Zeitsteuerung</p>
-              <h3>Wie viel Pause bleibt nach einer Unterbrechung?</h3>
-              <p>Der Timer lässt sich auch auf dem Sperrbildschirm anhalten. Nach dem Fortsetzen soll auf beiden Anzeigen dieselbe Restzeit stehen.</p>
+              <h3>Der Timer läuft, das iPhone ist gesperrt.</h3>
+              <p>Wenn ich den Timer auf dem Sperrbildschirm anhalte und in der App fortsetze, darf mir keine Sekunde Pause verloren gehen.</p>
               <dl>
-                <dt>Umsetzung</dt><dd>Solange der Timer läuft, zählt der Endzeitpunkt. Beim Anhalten speichert MolFit die übrigen Sekunden. Beim Fortsetzen berechnet es daraus ein neues Ende.</dd>
-                <dt>Testfall</dt><dd>Ich halte eine zweiminütige Pause nach 30 Sekunden an. Selbst wenn ich erst zehn Minuten später fortsetze, bleiben 90 Sekunden.</dd>
+                <dt>Umsetzung</dt><dd>Beide Anzeigen rechnen mit derselben Endzeit. Erst beim Anhalten speichere ich die restlichen Sekunden. Daraus ergibt sich beim Fortsetzen die neue Endzeit.</dd>
+                <dt>Testfall</dt><dd>Von zwei Minuten sind 30 Sekunden vorbei, als ich den Timer anhalte. Selbst wenn ich erst zehn Minuten später weitermache, müssen mir noch 90 Sekunden bleiben.</dd>
               </dl>
             </article>
             <article id="katalog" class="books">
               <p class="category">MolBooks · Datenintegration</p>
-              <h3>Welche Angaben gehören zur selben Buchausgabe?</h3>
-              <p>Die Deutsche Nationalbibliothek liefert Seitenzahl und Reihe, Open Library das Cover. In der Suche möchte ich die Ausgabe einmal sehen, mit allen drei Angaben.</p>
+              <h3>Ein Buch, zwei Treffer.</h3>
+              <p>Im Test liefern zwei Kataloge dieselbe Ausgabe von „Fourth Wing“. Die Deutsche Nationalbibliothek kennt die Seitenzahl und die Reihe, Open Library hat das Cover.</p>
               <dl>
-                <dt>Umsetzung</dt><dd>MolBooks vereinheitlicht die ISBN auf 13 Stellen und führt Treffer mit gleicher ISBN zusammen. Fehlende Angaben ergänzt die App aus der zweiten Quelle.</dd>
-                <dt>Testfall</dt><dd>Zwei Katalogeinträge für „Fourth Wing“ ergeben einen Treffer. Der Test prüft die 764 Seiten, die Reihe „Flammengeküsst“ und den Link zum Cover.</dd>
+                <dt>Umsetzung</dt><dd>Taschenbuch und gebundene Ausgabe heißen oft gleich. Deshalb führe ich nur Treffer mit derselben ISBN zusammen. Zehnstellige Nummern rechne ich vorher in die 13-stellige Form um.</dd>
+                <dt>Testfall</dt><dd>Im Ergebnis erwarte ich genau eine Ausgabe mit 764 Seiten, der Reihe „Flammengeküsst“ und dem Link zum Cover.</dd>
               </dl>
             </article>
             <article id="dosis" class="medi">
               <p class="category">MediMol · Datenkonsistenz</p>
-              <h3>Was passiert beim zweiten Tippen?</h3>
-              <p>Eine Einnahme ist bereits in der App bestätigt. Später wird auch die alte Mitteilung angetippt. Im Verlauf darf die Einnahme nur einmal stehen.</p>
+              <h3>Die alte Erinnerung ist noch da.</h3>
+              <p>Die Einnahme ist schon in der App bestätigt. Ein späterer Tipp auf die Mitteilung darf sie kein zweites Mal im Kalender eintragen.</p>
               <dl>
-                <dt>Umsetzung</dt><dd>Jede geplante Einnahme hat eine eindeutige Kennung aus Plan, Zyklus und Tag. App und Mitteilung beziehen sich damit auf denselben Eintrag.</dd>
-                <dt>Testfall</dt><dd>Im Test bestätige ich dieselbe Einnahme erst über die App, dann über eine alte Mitteilung. Die zweite Bestätigung erkennt MediMol als Duplikat.</dd>
+                <dt>Umsetzung</dt><dd>Aus Plan, Zyklus und Tag bilde ich für jede Einnahme eine eindeutige Kennung. Dieselbe Kennung steckt in der Mitteilung. So weiß die App, zu welchem Eintrag der Tipp gehört.</dd>
+                <dt>Testfall</dt><dd>Ich schicke beide Bestätigungen direkt hintereinander. Die erste wird gespeichert, die zweite als Duplikat erkannt.</dd>
               </dl>
             </article>
           </div>
@@ -256,13 +257,11 @@
       </div>
     </section>
     <section id="ueber-mich" class="wrap about" aria-labelledby="about-title">
+      <h2 id="about-title">Über mich<span>.</span></h2>
       <div>
-        <p class="eyebrow">Über mich</p>
-        <h2 id="about-title">Christopher <br>Mätzel<span>.</span></h2>
-      </div>
-      <div>
-        <p>Nach Feierabend entwickle ich iOS-Apps und betreibe meine eigene Cloud. Am liebsten arbeite ich an Funktionen, die ich selbst jeden Tag nutze.</p>
-        <p>Wenn ich nach ein paar Tagen eine Funktion wieder umbaue, interessiert mich, welche Frage ich am Anfang übersehen habe. Das hilft mir als Requirements Engineer, mit Fachbereichen und Entwicklung früh über Sonderfälle zu sprechen und gemeinsam festzulegen, woran wir eine gute Lösung erkennen.</p>
+        <p>Manchmal tüftle ich abends am Netzwerk meiner eigenen Cloud. An anderen Abenden beschäftigt mich eine einzige Kalendernotiz.</p>
+        <p>In MediMol kann man den Beginn einer Packung nachträglich korrigieren. Der Einnahmeplan verschiebt sich entsprechend. Aber die Notiz vom Dienstag gehört immer noch zum Dienstag.</p>
+        <p>Bei meinen Apps muss ich solche Fragen selbst beantworten. Auch im Beruf frage ich als Requirements Engineer inzwischen früher nach, ob eine neue Regel für bestehende Einträge gelten soll.</p>
         <a class="pill primary" href="https://github.com/cozymol"><svg aria-hidden="true"><use href="#github"/></svg>Mein GitHub-Profil</a>
       </div>
     </section>

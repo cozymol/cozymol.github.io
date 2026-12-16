@@ -118,7 +118,7 @@ onArrows(selector, step => {
   tabs[featured].focus();
 });
 selector.hidden = false;
-document.querySelectorAll('h1 > span, .role, .lead, .actions').forEach((line, i) => {
+document.querySelectorAll('h1 > span, .lead, .actions').forEach((line, i) => {
   reveal(line, {opacity: 0, translate: '0 20px'}, 760, i * 70);
 });
 phones.forEach((phone, i) => {
